@@ -65,7 +65,8 @@ input[type=range]{width:100%;accent-color:var(--coral);height:28px}
 .panel{display:none}
 .panel.on{display:block}
 .panel h2{font-size:1.35rem;margin:0 0 6px;font-weight:900}
-.panel h3{font-size:1.05rem;margin:22px 0 6px;font-weight:700}
+.panel h3,.step h3{font-size:1.05rem;margin:18px 0 6px;font-weight:700}
+.step p{margin:6px 0}.step h2{font-size:1.35rem;margin:0 0 6px;font-weight:900}
 .panel p{margin:6px 0}
 .lead{color:var(--ink2)}
 .box{border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:12px 0;background:#fff}
@@ -146,7 +147,7 @@ table.anova td.nsc{color:#A3127B;font-weight:700}
 .score{font-size:1.1rem;font-weight:700;margin:10px 0}
 .qfoot{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 footer{max-width:1320px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 30px;color:var(--muted);font-size:.85rem}
-/* 第 7 頁 論文 */
+/* 第 7 章 論文 */
 #apaWrap{padding:18px 26px;overflow-y:auto;width:100%}
 .apa-head{display:flex;flex-direction:column;margin-bottom:6px}
 .apa-no{font-weight:700}
@@ -157,7 +158,7 @@ table.apa thead th{border-top:2px solid var(--ink);border-bottom:1px solid var(-
 table.apa td{padding:6px 8px;text-align:center;white-space:nowrap}
 table.apa td:first-child,table.apa th:first-child{text-align:left}
 table.apa tbody tr:last-child td{border-bottom:2px solid var(--ink)}
-table.apa i,.apa-note i,.para i,.rules i,table.anova i,.bugpara i,#bugExp i,.panel p i{font-family:"Times New Roman",serif;font-size:1.08em}
+table.apa i,.apa-note i,.para i,.rules i,table.anova i,.bugpara i,#bugExp i,.step p i,.keybig i,.keymid i,.fq i{font-family:"Times New Roman",serif;font-size:1.08em}
 .apa-note{font-size:.88rem;margin:6px 0 10px;color:var(--ink)}
 [data-src]{cursor:pointer;border-radius:5px;padding:0 3px;transition:background .12s}
 [data-src]:hover{background:#EDE8FF}
@@ -234,6 +235,71 @@ body.stage .srcbox{font-size:18px}
 body.stage .para{font-size:20px}
 body.stage .para-h{font-size:22px}
 body:not(.stage) .fsbtn{display:none}
+/* ===== v03 章節＋步驟 ===== */
+.stepbar{display:flex;align-items:center;gap:10px;padding:0 0 10px;margin-bottom:10px;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:2}
+.stepbar .dots{display:flex;gap:8px;flex:1 1 auto;align-items:center}
+.stepbar .dot{width:14px;height:14px;border-radius:50%;background:var(--line);border:0;padding:0;cursor:pointer}
+.stepbar .dot.done{background:#B9AEF5}
+.stepbar .dot.cur{background:var(--blue);width:34px;border-radius:7px}
+.stepbar .slbl{color:var(--muted);font-size:.85rem;white-space:nowrap}
+.stepbar .btn{white-space:nowrap}
+.btn:disabled{opacity:.35;cursor:default}
+.step{display:none}
+.step.on{display:block}
+.fq{font-size:1.4rem;font-weight:900;line-height:1.35;margin:2px 0 12px}
+.fq .num{color:var(--blue)}
+.keybig{font-size:1.5rem;font-weight:900;color:var(--blue);margin:6px 0}
+.keybig.coral{color:#A3127B}
+.keymid{font-size:1.1rem;font-weight:900;color:#4B32B8;margin:8px 0}
+.chips{display:flex;flex-direction:column;gap:8px;margin:8px 0}
+.chips span{background:var(--wash);border-radius:var(--r);padding:8px 14px;font-weight:700}
+.chips span b{color:var(--blue);margin-right:8px}
+.box.try{background:#FFF9FD}
+.box.try h3{color:#A3127B;margin-bottom:4px}
+.box.try p{margin:0}
+details.more{margin:12px 0;border:1px solid var(--line);border-radius:var(--r);padding:2px 14px;background:#fff}
+details.more summary{cursor:pointer;font-weight:700;padding:8px 0;color:var(--ink2)}
+details.more[open]{padding-bottom:10px}
+.btn.sm{min-height:30px;padding:2px 12px;font-size:.85rem;margin-left:4px}
+.sidefoot{margin-top:18px;padding-top:8px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem}
+.sidefoot p{margin:4px 0}
+.sidefoot .btn.sm{margin-left:0}
+.viewrow .btn{padding:4px 12px}
+body.stage main{padding:16px 40px 16px}
+body.stage nav.tabs button{font-size:20px;padding:10px 9px 12px}
+body.stage .stepbar .btn{font-size:19px;min-height:44px}
+body.stage .stepbar .slbl{font-size:16px}
+body.stage .fq{font-size:32px}
+body.stage .keybig{font-size:34px}
+body.stage .keymid{font-size:24px}
+body.stage .chips span{font-size:24px;padding:10px 16px}
+body.stage .box.try h3{font-size:20px;margin-top:0}
+body.stage details.more summary{font-size:19px}
+body.stage .btn.sm{font-size:16px;min-height:34px;padding:2px 12px}
+body.stage .sidefoot{font-size:15px}
+body.stage .legend-row{font-size:18px}
+body.stage .step h3{font-size:24px}
+body.stage .step p{line-height:1.6}
+body.stage .quiz h2{font-size:30px;margin:0 0 4px}
+@media (max-width:900px){.stepbar .slbl{display:none}}
+
+.step.on{display:block}
+.step.quiz{max-width:none}
+.chips3{margin:6px 0 10px;padding-left:1.3em}
+.chips3 li{margin:4px 0;font-weight:700}
+.viewrow{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.shared{margin:6px 0}
+#chart3d{cursor:grab}
+body.stage .chips3{font-size:24px}
+body.stage .viewrow .btn{font-size:17px}
+body.stage .refs p{font-size:16px}
+body.stage .step table.anova{font-size:19px}
+body.stage .rules{font-size:21px}
+body.stage .opt3 button{font-size:22px;padding:10px 16px}
+body.stage .bugpara{font-size:19px}
+body.stage .bn b{font-size:30px}
+body.stage .varlist span{font-size:16px}
+
 @media (max-width:900px){
   main{grid-template-columns:minmax(0,1fr)}
   .stage{position:static}
@@ -249,15 +315,15 @@ body:not(.stage) .fsbtn{display:none}
     <h1>Jodus複迴歸互動實驗室 <span class="eq">ŷ = b₀ + b₁x₁ + b₂x₂</span></h1>
     <p>外送平台：等太久和運費太貴，哪個比較影響滿意度？</p>
   </div>
-  <nav class="tabs" role="tablist" aria-label="單元步驟">
-    <button role="tab" data-tab="1" aria-selected="true"><span class="n">1</span>先猜一猜</button>
-    <button role="tab" data-tab="2" aria-selected="false"><span class="n">2</span>迴歸平面</button>
-    <button role="tab" data-tab="3" aria-selected="false"><span class="n">3</span>偏迴歸係數</button>
-    <button role="tab" data-tab="4" aria-selected="false"><span class="n">4</span>R²與調整R²</button>
-    <button role="tab" data-tab="5" aria-selected="false"><span class="n">5</span>F與t檢定</button>
-    <button role="tab" data-tab="6" aria-selected="false"><span class="n">6</span>共線性</button>
-    <button role="tab" data-tab="7" aria-selected="false"><span class="n">7</span>論文怎麼寫</button>
-    <button role="tab" data-tab="8" aria-selected="false"><span class="n">8</span>自我檢測</button>
+  <nav class="tabs" role="tablist" aria-label="單元章節">
+    <button role="tab" data-ch="1" aria-selected="true"><span class="n">1</span>控制變數</button>
+    <button role="tab" data-ch="2" aria-selected="false"><span class="n">2</span>迴歸平面</button>
+    <button role="tab" data-ch="3" aria-selected="false"><span class="n">3</span>偏迴歸係數</button>
+    <button role="tab" data-ch="4" aria-selected="false"><span class="n">4</span>R²與調整R²</button>
+    <button role="tab" data-ch="5" aria-selected="false"><span class="n">5</span>F與t檢定</button>
+    <button role="tab" data-ch="6" aria-selected="false"><span class="n">6</span>共線性</button>
+    <button role="tab" data-ch="7" aria-selected="false"><span class="n">7</span>論文怎麼寫</button>
+    <button role="tab" data-ch="8" aria-selected="false"><span class="n">8</span>自我檢測</button>
   </nav>
   <button class="btn fsbtn" id="fsBtn" title="全螢幕（F 鍵）">全螢幕</button>
 </header>
@@ -276,118 +342,85 @@ body:not(.stage) .fsbtn{display:none}
         <div class="apa-head"><span class="apa-no">表 1</span><span class="apa-title">外送時間與運費對顧客滿意度的複迴歸分析</span></div>
         <div class="apa-scroll"><table class="apa" id="apaTable"></table></div>
         <p class="apa-note" id="apaNote"></p>
-        <div class="srcbox" id="srcBox"><b>點表格或段落裡的任何數字</b>，這裡會告訴你它是在哪一頁算出來的。</div>
+        <div class="srcbox" id="srcBox"><b>點表格或段落裡的任何數字</b>，這裡會告訴你它是在哪一章算出來的。</div>
         <h3 class="para-h">結果段落範例 <span class="tag blue">隨資料即時改寫</span></h3>
         <div class="para" id="apaPara"></div>
       </div>
     </div>
-    <div class="toolbar">
-      <div class="hint" id="hint2d">
-        <span><kbd>點空白處</kbd> 新增訂單（運費取平均）</span>
-        <span><kbd>拖曳</kbd> 移動</span>
-        <span><kbd>點兩下</kbd> 刪除</span>
-        <button class="btn" id="delMode" aria-pressed="false">刪除模式（觸控用）</button>
-      </div>
-      <div class="hint" id="hint3d" hidden>
-        <span><kbd>拖曳空白處</kbd> 旋轉</span>
-        <span><kbd>拖曳資料點</kbd> 上下改滿意度</span>
-        <span style="margin-left:6px">視角：</span>
-        <button class="btn" data-view="obl">斜上方</button>
-        <button class="btn" data-view="front">正面</button>
-        <button class="btn" data-view="along2">沿運費方向</button>
-        <button class="btn" data-view="along1">沿時間方向</button>
-        <button class="btn" data-view="top">俯視</button>
-      </div>
-      <div class="hint" id="hintNoise" hidden>
-        <button class="btn primary" id="noiseAdd">＋ 加入一個無關變數</button>
-        <button class="btn" id="noiseDel">－ 移除一個</button>
-        <button class="btn" id="noiseReset">重來</button>
-        <span id="noiseMsg"></span>
-      </div>
-      <div class="presets" id="presetBar" aria-label="載入資料">
-        <span class="plbl">資料：</span>
-        <button class="btn" data-preset="base">正常（30 筆訂單）</button>
-        <button class="btn" data-preset="collin">高度共線</button>
-        <button class="btn" data-preset="supp">抑制效果</button>
-        <button class="btn" data-preset="fee0">運費無關</button>
-        <button class="btn" data-preset="none">毫無關係</button>
-      </div>
-    </div>
   </section>
 
-  <section class="side">
+  <section class="side" id="side">
+    <div class="stepbar" id="stepbar">
+      <button class="btn" id="prevStep" aria-label="上一步">◀</button>
+      <div class="dots" id="dots"></div>
+      <span class="slbl" id="stepLbl"></span>
+      <button class="btn primary" id="nextStep">下一步 ▶</button>
+    </div>
 
-    <!-- ---------- 1 先猜一猜 ---------- -->
-    <div class="panel on" data-panel="1">
-      <h2>只看外送時間，會不會冤枉它？</h2>
-      <p class="lead">某外送平台抽出 30 筆訂單，記錄<strong>外送時間</strong>（分鐘）、<strong>運費</strong>（元）和顧客給的<strong>滿意度</strong>（0–100 分）。左圖只畫了外送時間和滿意度。</p>
-      <div class="box wash">
-        <p>只用外送時間預測滿意度，斜率是 <span class="num c-blue" id="g1simple"></span>：外送時間每多 1 分鐘，滿意度平均少 <span id="g1simpleAbs"></span> 分。</p>
-      </div>
-      <div class="box try">
-        <h3>先猜一猜</h3>
-        <p>把<strong>運費</strong>也放進模型以後，外送時間的係數會變成怎樣？</p>
-        <div class="opt3" id="guessOpts">
-          <button data-g="0">A. 變得更負（外送時間的影響看起來更大）</button>
-          <button data-g="1">B. 差不多，因為運費和外送時間是兩回事</button>
-          <button data-g="2">C. 變得比較不負（外送時間的影響看起來變小）</button>
-        </div>
-        <p class="feedback" id="guessFb"></p>
-      </div>
-
-      <div id="afterReveal" hidden>
-        <div class="cards2">
-          <div class="bn"><span class="lbl">只看外送時間（簡單迴歸）</span><b class="c-grey" id="r1s"></b><small>灰色虛線</small></div>
-          <div class="bn"><span class="lbl">同時放入運費（複迴歸）</span><b class="c-blue" id="r1m"></b><small>紫色實線（運費固定在平均值）</small></div>
-        </div>
-        <h3>為什麼會變？</h3>
-        <p>左圖的點已經依<strong>運費</strong>上色：顏色愈深，運費愈高。你會發現深色的點大多在右邊，也就是<strong>外送時間長的訂單，運費通常也比較高</strong>（相關係數 <i>r</i> = <span class="num" id="r1r12"></span>）。距離遠，時間就長、運費也貴。</p>
-        <p>運費高本身也會讓顧客不開心。只看外送時間時，迴歸線把「運費貴」造成的不滿，也一起算到外送時間頭上了。放進運費以後，外送時間的係數只剩下<strong>它自己的影響</strong>。</p>
-        <div class="box wash"><p><strong>這就是複迴歸最重要的一句話</strong>：b₁ 是「在運費相同的情況下」，外送時間多 1 分鐘，滿意度平均改變多少。下一頁用立體圖看看它長什麼樣子。</p></div>
-        <div class="box try">
-          <h3>動手試試</h3>
-          <ol>
-            <li>把右下角幾個深色（高運費）的點往上拖，兩條線的斜率各怎麼變？</li>
-            <li>點下方「抑制效果」資料：這次加入運費後，係數反而<strong>變得更負</strong>。很多人以為係數只會變小，其實兩種方向都可能。</li>
-          </ol>
-        </div>
-        <details class="grad">
-          <summary>研究所延伸：遺漏變數偏誤的公式</summary>
-          <p>簡單迴歸的斜率可以拆成：</p>
-          <p style="text-align:center">$$b_{\text{簡單}} = b_1 + b_2\,d_{21}$$</p>
-          <p>其中 d₂₁ 是「用外送時間預測運費」的斜率。也就是說，簡單迴歸的斜率 = 外送時間自己的效果 + 運費的效果 × 兩者的關聯。</p>
-          <p class="num" id="ovbTxt"></p>
-          <p>只要遺漏的變數（運費）<strong>同時</strong>和 y 有關、也和 x 有關，b₂ 和 d₂₁ 都不是 0，簡單迴歸的係數就會有偏誤（omitted variable bias）。</p>
+    <!-- ================= 第 1 章 控制變數 ================= -->
+    <div class="step" data-ch="1" data-s="1">
+      <p class="fq">只看外送時間：多 1 分鐘，滿意度少幾分？</p>
+      <p class="keybig" id="g1simple"></p>
+      <p class="keymid">只用一個自變數的簡單迴歸（灰色虛線）</p>
+      <div class="box try"><h3>動手試試</h3><p>把右下角幾個點往上拖，看斜率變平；拖不好也沒關係，按右欄底部「↺ 回到原始資料」就能復原。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>某外送平台抽出 30 筆訂單，記錄<strong>外送時間</strong>（分鐘）、<strong>運費</strong>（元）和顧客給的<strong>滿意度</strong>（0–100 分）。左圖只畫了外送時間和滿意度：外送時間每多 1 分鐘，滿意度平均少 <span id="g1simpleAbs"></span> 分。</p>
+        <details class="fold"><summary>資料表（可直接修改數字）</summary>
+          <div class="scroll" style="max-height:260px"><table class="calc datatable" id="dataTable1"></table></div>
+          <p style="margin-top:8px"><button class="btn addRow">新增一筆</button></p>
         </details>
-      </div>
-      <details class="fold"><summary>資料表（可直接修改數字）</summary>
-        <div class="scroll" style="max-height:260px"><table class="calc datatable" id="dataTable1"></table></div>
-        <p style="margin-top:8px"><button class="btn addRow">新增一筆</button></p>
       </details>
     </div>
 
-    <!-- ---------- 2 迴歸平面 ---------- -->
-    <div class="panel" data-panel="2">
-      <h2>兩個自變數：線變成一個平面</h2>
-      <p class="lead">地板是外送時間（x₁）和運費（x₂），高度是滿意度（y）。每筆訂單是空中的一個點，複迴歸要找的是一片<strong class="c-blue">最貼近所有點的平面</strong>。</p>
-      <p style="text-align:center">$$\hat{y}=b_0+b_1x_1+b_2x_2$$</p>
-      <p class="box wash num" id="eq2" style="font-size:1.1rem"></p>
-      <div class="cards2">
-        <div class="bn"><span class="lbl">b₁：沿外送時間方向的斜率</span><b class="c-blue" id="s2b1"></b><small>運費固定時，多 1 分鐘</small></div>
-        <div class="bn"><span class="lbl">b₂：沿運費方向的斜率</span><b class="c-blue" id="s2b2"></b><small>外送時間固定時，多 1 元</small></div>
+    <div class="step" data-ch="1" data-s="2">
+      <p class="fq">放進<span class="num">運費</span>後，外送時間的係數會怎樣？</p>
+      <div class="opt3" id="guessOpts">
+        <button data-g="0">A. 變得更負（影響看起來更大）</button>
+        <button data-g="1">B. 差不多，運費和時間是兩回事</button>
+        <button data-g="2">C. 變得比較不負（影響看起來變小）</button>
       </div>
-      <p>桃紅色線段是每個點到平面的<strong class="c-coral">殘差</strong>。最小平方法仍然一樣：讓所有殘差平方和最小。</p>
-      <label class="chk"><input type="checkbox" id="show3res" checked> 顯示殘差</label>
-      <label class="chk"><input type="checkbox" id="show3plane" checked> 顯示迴歸平面</label>
-      <p class="box wash" id="sel3">點一下資料點，可以看到它的實際值、預測值和殘差。</p>
-      <div class="box try">
-        <h3>動手試試</h3>
-        <ol>
-          <li>按「沿運費方向」：平面側過來變成<strong>一條線</strong>，這條線的斜率就是 b₁。再按「沿時間方向」，看到的斜率就是 b₂。</li>
-          <li>按「正面」：這時運費的高低混在一起，平面變成一條斜帶，不再是一條線。這就是只看外送時間時看不清楚的原因。</li>
-          <li>拖曳一個點上下移動，看平面怎麼跟著傾斜。轉錯方向看不懂也沒關係，按「斜上方」就能回來。</li>
-        </ol>
+      <p class="feedback" id="guessFb"></p>
+      <div id="afterReveal" hidden>
+        <div class="cards2">
+          <div class="bn"><span class="lbl">只看外送時間</span><b class="c-grey" id="r1s"></b><small>灰色虛線</small></div>
+          <div class="bn"><span class="lbl">同時放入運費</span><b class="c-blue" id="r1m"></b><small>紫色實線</small></div>
+        </div>
       </div>
+      <div class="box try"><h3>動手試試</h3><p>先選一個答案再看圖。很多人會選 B，猜錯很正常。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>紫色實線是複迴歸的 b₁：<strong>運費相同</strong>（固定在平均值）時，外送時間多 1 分鐘，滿意度平均改變多少。下一步看它為什麼和灰線不一樣。</p>
+      </details>
+    </div>
+
+    <div class="step" data-ch="1" data-s="3">
+      <p class="fq">為什麼會變？時間長的訂單，<span class="num">運費</span>也比較貴</p>
+      <p class="keybig">外送時間 × 運費：<i>r</i> = <span id="r1r12"></span></p>
+      <p class="keymid">點的顏色愈深，運費愈高</p>
+      <div class="box try"><h3>動手試試</h3><p>按 <button class="btn sm" data-preset="supp">抑制效果</button>：這次放入運費後，係數反而變得更負。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>距離遠，時間就長、運費也貴。運費高本身也會讓顧客不開心，只看外送時間時，迴歸線把「運費貴」的不滿也算到外送時間頭上。放進運費以後，b₁ 只剩下外送時間<strong>自己</strong>的影響。</p>
+        <p>係數可能變小，也可能變大（抑制效果），兩種方向都有。</p>
+      </details>
+      <details class="grad">
+        <summary>研究所延伸：遺漏變數偏誤的公式</summary>
+        <p>簡單迴歸的斜率可以拆成：</p>
+        <p style="text-align:center">$$b_{\text{簡單}} = b_1 + b_2\,d_{21}$$</p>
+        <p>其中 d₂₁ 是「用外送時間預測運費」的斜率。也就是說，簡單迴歸的斜率 = 外送時間自己的效果 + 運費的效果 × 兩者的關聯。</p>
+        <p class="num" id="ovbTxt"></p>
+        <p>只要遺漏的變數（運費）<strong>同時</strong>和 y 有關、也和 x 有關，b₂ 和 d₂₁ 都不是 0，簡單迴歸的係數就會有偏誤（omitted variable bias）。</p>
+      </details>
+    </div>
+
+    <!-- ================= 第 2 章 迴歸平面 ================= -->
+    <div class="step" data-ch="2" data-s="1">
+      <p class="fq">兩個自變數：線變成一個<span class="num">平面</span></p>
+      <p class="keymid" style="text-align:center">ŷ = b₀ + b₁x₁ + b₂x₂</p>
+      <p class="keybig" id="eq2" style="font-size:1.05rem"></p>
+      <div class="slot" data-for="sh2"></div>
+      <div class="box try"><h3>動手試試</h3><p>在空白處拖曳旋轉，找一個看得最清楚的角度；轉亂了按「斜上方」就能回來。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>地板是外送時間（x₁）和運費（x₂），高度是滿意度（y）。每筆訂單是空中的一個點，複迴歸找的是一片最貼近所有點的平面。最小平方法和簡單迴歸一樣：讓殘差平方和最小。</p>
+      </details>
       <details class="grad">
         <summary>研究所延伸：矩陣形式</summary>
         <p>把 n 筆資料寫成矩陣，X 的第一欄全是 1（截距），後面是各個自變數：</p>
@@ -395,79 +428,126 @@ body:not(.stage) .fsbtn{display:none}
         <p>不論有幾個自變數，公式都一樣。k 個自變數時，迴歸「平面」是 k 維空間中的超平面（hyperplane），畫不出來，但意義相同。</p>
         <p class="num" id="matTxt"></p>
       </details>
-      <details class="fold"><summary>資料表（可直接修改數字）</summary>
-        <div class="scroll" style="max-height:260px"><table class="calc datatable" id="dataTable2"></table></div>
-        <p style="margin-top:8px"><button class="btn addRow">新增一筆</button></p>
+    </div>
+
+    <div class="step" data-ch="2" data-s="2">
+      <p class="fq">沿運費方向看：平面變成一條線，斜率就是 <span class="num">b₁</span></p>
+      <p class="keybig">b₁ = <span id="s2b1"></span></p>
+      <p class="keymid">運費相同時，外送時間多 1 分鐘</p>
+      <div class="slot" data-for="sh2"></div>
+      <div class="box try"><h3>動手試試</h3><p>按「正面」比較：運費高低混在一起，就看不出一條線了。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>順著運費的方向看過去，運費的高低全部疊在一起，只剩下外送時間的變化。這時看到的斜率，就是「運費固定時」外送時間的效果，也就是偏迴歸係數 b₁。</p>
       </details>
     </div>
 
-    <!-- ---------- 3 偏迴歸係數 ---------- -->
-    <div class="panel" data-panel="3">
-      <h2>「控制其他變數」到底在做什麼？</h2>
-      <p class="lead">偏迴歸係數（partial regression coefficient）是把另一個變數的影響「扣掉」以後，剩下的關係。</p>
-      <div>
-        <span class="seg" id="focusSeg"><button data-f="x1" class="on">看外送時間</button><button data-f="x2">看運費</button></span>
-        <span class="seg" id="viewSeg"><button data-v="raw" class="on">原始散布圖</button><button data-v="av">扣掉另一個變數後</button></span>
-      </div>
-      <div class="cards2">
-        <div class="bn"><span class="lbl" id="c3sL"></span><b class="c-grey" id="c3s"></b><small>灰色虛線</small></div>
-        <div class="bn"><span class="lbl" id="c3mL"></span><b class="c-blue" id="c3m"></b><small>紫色實線</small></div>
-      </div>
-      <h3>扣掉另一個變數，分三步</h3>
-      <ol id="avSteps" style="padding-left:1.3em;margin:4px 0"></ol>
-      <p>按「扣掉另一個變數後」看看：圖上的線斜率<strong>剛好等於</strong>複迴歸的係數。</p>
+    <div class="step" data-ch="2" data-s="3">
+      <p class="fq">沿外送時間方向看：斜率就是 <span class="num">b₂</span></p>
+      <p class="keybig">b₂ = <span id="s2b2"></span></p>
+      <p class="keymid">外送時間相同時，運費多 1 元</p>
+      <div class="slot" data-for="sh2"></div>
+      <div class="box try"><h3>動手試試</h3><p>來回按「沿運費方向」和「沿時間方向」，比較兩條線哪一條比較陡。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>b₁、b₂ 的單位不同（分鐘、元），不能直接比大小；要比較時看標準化係數 β（第 7 章第 2 步）。</p>
+      </details>
+    </div>
 
-      <h3>變異拆成四塊</h3>
+    <div class="step" data-ch="2" data-s="4">
+      <p class="fq">殘差：每筆訂單到平面的<span class="num">距離</span></p>
+      <p class="keymid" id="sel3">點一下資料點，看它的實際值、預測值和殘差。</p>
+      <div class="slot" data-for="sh2"></div>
+      <div class="box try"><h3>動手試試</h3><p>點一個點，再上下拖曳，看平面怎麼跟著傾斜。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>桃紅色線段是每個點到平面的殘差（實際值 − 預測值）。選取一個點時，其他點會淡化，方便看清楚這一筆。</p>
+        <details class="fold"><summary>資料表（可直接修改數字）</summary>
+          <div class="scroll" style="max-height:260px"><table class="calc datatable" id="dataTable2"></table></div>
+          <p style="margin-top:8px"><button class="btn addRow">新增一筆</button></p>
+        </details>
+      </details>
+    </div>
+
+    <div class="shared" id="sh2" hidden>
+      <div class="viewrow">
+        <button class="btn sm" data-view="obl">斜上方</button>
+        <button class="btn sm" data-view="front">正面</button>
+        <button class="btn sm" data-view="along2">沿運費方向</button>
+        <button class="btn sm" data-view="along1">沿時間方向</button>
+        <button class="btn sm" data-view="top">俯視</button>
+      </div>
+      <label class="chk"><input type="checkbox" id="show3res"> 顯示殘差</label>
+      <label class="chk" hidden><input type="checkbox" id="show3plane" checked> 顯示迴歸平面</label>
+    </div>
+
+    <!-- ================= 第 3 章 偏迴歸係數 ================= -->
+    <div class="step" data-ch="3" data-s="1">
+      <p class="fq">「控制運費」＝先把運費的影響<span class="num">扣掉</span></p>
+      <ol class="chips3" id="avSteps"></ol>
+      <div class="box try"><h3>動手試試</h3><p>把一個深色（高運費）的點往下拖，比較灰線和紫線誰變得多。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>偏迴歸係數（partial regression coefficient）是把另一個變數的影響「扣掉」以後，剩下的關係。左圖仍是原始散布圖，灰色虛線是簡單迴歸，紫色實線是複迴歸的 b₁。</p>
+      </details>
+    </div>
+
+    <div class="step" data-ch="3" data-s="2">
+      <p class="fq">扣掉另一個變數後，斜率剛好是<span class="num">偏迴歸係數</span></p>
+      <div class="cards2">
+        <div class="bn"><span class="lbl" id="c3sL"></span><b class="c-grey" id="c3s"></b><small>簡單迴歸</small></div>
+        <div class="bn"><span class="lbl" id="c3mL"></span><b class="c-blue" id="c3m"></b><small>＝左圖紫線的斜率</small></div>
+      </div>
+      <span class="seg" id="focusSeg"><button data-f="x1" class="on">看外送時間</button><button data-f="x2">看運費</button></span>
+      <div class="box try"><h3>動手試試</h3><p>切到「看運費」，確認左圖的斜率就是 b₂。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>左圖是偏迴歸圖（added-variable plot）：橫軸是「扣掉另一個變數後」的自變數，縱軸是「扣掉另一個變數後」的滿意度。這張圖只是「看」用的，不能拖曳。</p>
+      </details>
+      <details class="grad">
+        <summary>研究所延伸：Frisch–Waugh 定理與抑制變數</summary>
+        <p><strong>Frisch–Waugh–Lovell 定理</strong>：把 y 和 x₁ 都對其他自變數做迴歸取殘差，再用殘差對殘差做簡單迴歸，得到的斜率就等於複迴歸的 b₁。</p>
+        <p><strong>抑制效果</strong>（suppression）：加入另一個變數後，係數的絕對值反而變大。載入「抑制效果」資料試試（假設高運費多半是品質好的餐廳，運費對滿意度變成正的）。這時下一步的「共同解釋」可能變成負數，四塊的圖就不能照字面解讀了。</p>
+      </details>
+    </div>
+
+    <div class="step" data-ch="3" data-s="3">
+      <p class="fq">變異拆成四塊：各自<span class="num">獨有</span>和兩者<span class="num">共同</span></p>
       <svg class="mini" id="venn" viewBox="0 0 420 200" aria-label="三圓文氏圖"></svg>
       <div class="stack" aria-hidden="true"><span class="u1" id="stU1"></span><span class="sh" id="stSh"></span><span class="u2" id="stU2"></span><span class="un" id="stUn"></span></div>
       <div class="legend-row">
-        <span><span class="sw" style="background:var(--blue)"></span>只有外送時間解釋</span>
-        <span><span class="sw" style="background:#9C86F5"></span>兩者共同解釋</span>
-        <span><span class="sw" style="background:#4B32B8"></span>只有運費解釋</span>
+        <span><span class="sw" style="background:var(--blue)"></span>只有外送時間</span>
+        <span><span class="sw" style="background:#9C86F5"></span>兩者共同</span>
+        <span><span class="sw" style="background:#4B32B8"></span>只有運費</span>
         <span><span class="sw" style="background:#C9C6D9"></span>解釋不了</span>
       </div>
-      <p id="vennTxt" style="font-size:.95rem"></p>
-      <div class="box try">
-        <h3>動手試試</h3>
-        <ol>
-          <li>在「原始散布圖」把一個深色（高運費）的點往下拖，比較灰線和紫線誰變得多。</li>
-          <li>切到「看運費」，再按「扣掉另一個變數後」，確認斜率就是 b₂。</li>
-          <li>載入「高度共線」資料：共同解釋的那塊變得很大，各自獨有的部分變得很小。第 6 頁會解釋這為什麼是麻煩。</li>
-        </ol>
-      </div>
-      <details class="grad">
-        <summary>研究所延伸：Frisch–Waugh 定理與抑制變數</summary>
-        <p><strong>Frisch–Waugh–Lovell 定理</strong>：把 y 和 x₁ 都對其他自變數做迴歸取殘差，再用殘差對殘差做簡單迴歸，得到的斜率就等於複迴歸的 b₁。右圖「扣掉另一個變數後」就是這個圖，也叫偏迴歸圖（added-variable plot）。</p>
-        <p><strong>半淨相關平方</strong>（squared semipartial correlation）sr² 就是上面「只有某變數解釋」那一塊，也等於拿掉這個變數時 R² 會掉多少：</p>
+      <div class="box try"><h3>動手試試</h3><p>按 <button class="btn sm" data-preset="collin">高度共線</button>：共同的那塊變大，各自獨有的變很小，第 6 章會解釋這為什麼是麻煩。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p id="vennTxt"></p>
+        <p>「只有某變數解釋」那一塊叫半淨相關平方（squared semipartial correlation）sr²，也等於拿掉這個變數時 R² 會掉多少：</p>
         <p style="text-align:center">$$sr_j^2=\frac{t_j^2\,(1-R^2)}{n-k-1}$$</p>
         <p class="num" id="srTxt"></p>
-        <p><strong>抑制效果</strong>（suppression）：加入另一個變數後，係數的絕對值反而變大。載入「抑制效果」資料試試（假設高運費多半是品質好的餐廳，運費對滿意度變成正的）。這時「共同解釋」可能變成負數，四塊的圖就不能照字面解讀了。</p>
       </details>
     </div>
 
-    <!-- ---------- 4 R² 與調整後 R² ---------- -->
-    <div class="panel" data-panel="4">
-      <h2>多放變數，R² 一定會上升</h2>
-      <p class="lead">按左下方「加入一個無關變數」，把明顯和滿意度無關的變數一個一個塞進模型，看看 R² 和調整後 R² 怎麼變。</p>
-      <p style="margin-bottom:0">目前模型裡的變數：</p>
-      <div class="varlist" id="varList"></div>
-      <div class="cards2">
-        <div class="bn"><span class="lbl">R²</span><b class="c-blue" id="s4r2"></b><small id="s4r2d"></small></div>
-        <div class="bn"><span class="lbl">調整後 R²</span><b class="c-coral" id="s4adj"></b><small id="s4adjd"></small></div>
-      </div>
-      <h3>為什麼 R² 只升不降？</h3>
-      <p>最小平方法會用盡每個變數。就算變數和 y 毫無關係，樣本裡也總會有一點點「巧合的相關」可以拿來降低 SSE，所以 R² 不會下降。</p>
-      <h3>調整後 R²：多放一個變數，要付代價</h3>
-      <p style="text-align:center">$$R^2_{\text{adj}}=1-(1-R^2)\,\frac{n-1}{n-k-1}$$</p>
-      <p>k 是自變數個數。每多一個變數，分母 n − k − 1 變小，懲罰就變大。新變數帶來的 R² 增加量如果不夠多，調整後 R² 就會<strong>下降</strong>。</p>
-      <p class="box wash num" id="adjSteps"></p>
-      <div class="box try">
-        <h3>動手試試</h3>
-        <ol>
-          <li>連按 10 次「加入一個無關變數」：R² 一路往上，調整後 R² 卻大多往下走。</li>
-          <li>按「重來」，再到下方載入「毫無關係」：只有兩個變數時，調整後 R² 甚至會是<strong>負數</strong>，這不是算錯。</li>
-        </ol>
-      </div>
+    <!-- ================= 第 4 章 R² 與調整後 R² ================= -->
+    <div class="step" data-ch="4" data-s="1">
+      <p class="fq">多放無關變數，R² 一定會<span class="num">上升</span>？</p>
+      <div class="slot" data-for="sh4"></div>
+      <p class="keybig">R² = <span id="s4r2"></span></p>
+      <p class="keymid" id="s4r2d"></p>
+      <div class="box try"><h3>動手試試</h3><p>連按 10 次「＋ 加入一個無關變數」，看紫線一路往上。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>最小平方法會用盡每個變數。就算變數和 y 毫無關係，樣本裡也總會有一點點「巧合的相關」可以拿來降低 SSE，所以 R² 不會下降。</p>
+      </details>
+    </div>
+
+    <div class="step" data-ch="4" data-s="2">
+      <p class="fq">調整後 R²：多放一個變數，要付<span class="num">代價</span></p>
+      <div class="slot" data-for="sh4"></div>
+      <p class="keybig coral">調整後 R² = <span id="s4adj"></span></p>
+      <p class="keymid" id="s4adjd"></p>
+      <div class="box try"><h3>動手試試</h3><p>按「重來」，再按 <button class="btn sm" data-preset="none">毫無關係</button>：調整後 R² 會是<strong>負數</strong>，這不是算錯。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p style="text-align:center">$$R^2_{\text{adj}}=1-(1-R^2)\,\frac{n-1}{n-k-1}$$</p>
+        <p>k 是自變數個數。每多一個變數，分母 n − k − 1 變小，懲罰就變大。新變數帶來的 R² 增加量不夠多，調整後 R² 就會下降。</p>
+        <p class="num" id="adjSteps"></p>
+      </details>
       <details class="grad">
         <summary>研究所延伸：階層迴歸與 ΔR² 檢定</summary>
         <p>依理論分批放入變數，檢定每一批新增的解釋力是否顯著：</p>
@@ -477,30 +557,34 @@ body:not(.stage) .fsbtn{display:none}
       </details>
     </div>
 
-    <!-- ---------- 5 F 與 t 檢定 ---------- -->
-    <div class="panel" data-panel="5">
-      <h2>兩種檢定，回答兩個不同的問題</h2>
-      <p class="lead">簡單迴歸只有一個自變數，F 檢定和 t 檢定結論一樣（t² = F）。到了複迴歸，兩者就分家了。</p>
-      <div class="cards2">
-        <div class="bn"><span class="lbl">整體 F 檢定</span><b class="c-blue" style="font-size:1.05rem">這「一組」變數有沒有用？</b><small>H₀：β₁ = β₂ = 0</small></div>
-        <div class="bn"><span class="lbl">個別 t 檢定</span><b class="c-blue" style="font-size:1.05rem">控制其他變數後，這一個還有沒有用？</b><small>H₀：βⱼ = 0</small></div>
-      </div>
-      <h3>整體 F 檢定</h3>
-      <p style="text-align:center">$$F=\frac{\text{SSR}/k}{\text{SSE}/(n-k-1)}=\frac{\text{MSR}}{\text{MSE}}$$</p>
+    <div class="shared" id="sh4" hidden>
+      <p style="margin:4px 0"><button class="btn primary sm" id="noiseAdd">＋ 加入一個無關變數</button><button class="btn sm" id="noiseDel">－ 移除</button><button class="btn sm" id="noiseReset">重來</button></p>
+      <div class="varlist" id="varList"></div>
+      <p class="keymid" id="noiseMsg" style="margin:0"></p>
+    </div>
+
+    <!-- ================= 第 5 章 F 與 t 檢定 ================= -->
+    <div class="step" data-ch="5" data-s="1">
+      <p class="fq">F 檢定：這「<span class="num">一組</span>」變數有沒有用？</p>
+      <p class="keymid">H₀：β₁ = β₂ = 0</p>
       <table class="anova" id="anova5"></table>
-      <p class="num" id="f5Txt"></p>
-      <h3>個別 t 檢定與信賴區間</h3>
-      <p style="text-align:center">$$t_j=\frac{b_j}{SE(b_j)},\quad df=n-k-1,\qquad b_j\pm t_{.025,\,df}\,SE(b_j)$$</p>
+      <p class="keymid" id="f5Txt"></p>
+      <div class="box try"><h3>動手試試</h3><p>按 <button class="btn sm" data-preset="none">毫無關係</button>：F 掉到臨界值左邊，看左上圖的藍線。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p style="text-align:center">$$F=\frac{\text{SSR}/k}{\text{SSE}/(n-k-1)}=\frac{\text{MSR}}{\text{MSE}}$$</p>
+        <p>簡單迴歸只有一個自變數，F 和 t 結論一樣（t² = F）；到了複迴歸，兩者就分家了。F 顯著只代表外送時間和運費<strong>至少有一個</strong>有解釋力。</p>
+      </details>
+    </div>
+
+    <div class="step" data-ch="5" data-s="2">
+      <p class="fq">t 檢定：控制其他變數後，這「<span class="num">一個</span>」還有沒有用？</p>
+      <p class="keymid">H₀：βⱼ = 0；區間跨過 0（灰色）＝不顯著</p>
       <table class="anova" id="coef5"></table>
-      <p style="font-size:.95rem">左下圖每條橫線是一個係數的 95% 信賴區間：跨過 0（灰色）就是不顯著。</p>
-      <div class="box try">
-        <h3>動手試試</h3>
-        <ol>
-          <li>載入「運費無關」：F 仍然顯著，但運費的區間跨過 0。整體有用，不代表每個變數都有用。</li>
-          <li>載入「高度共線」：F 很顯著，兩個 t 卻<strong>都不顯著</strong>。很多人第一次看到會以為算錯了，第 6 頁揭曉原因。</li>
-          <li>載入「毫無關係」：F 不顯著，兩條區間都跨過 0。</li>
-        </ol>
-      </div>
+      <div class="box try"><h3>動手試試</h3><p>按 <button class="btn sm" data-preset="fee0">運費無關</button>：運費的區間跨過 0，但 F 仍然顯著。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p style="text-align:center">$$t_j=\frac{b_j}{SE(b_j)},\quad df=n-k-1,\qquad b_j\pm t_{.025,\,df}\,SE(b_j)$$</p>
+        <p>整體有用，不代表每個變數都有用。左下圖每條橫線是一個係數的 95% 信賴區間。</p>
+      </details>
       <details class="grad">
         <summary>研究所延伸：虛擬變數（dummy variable）</summary>
         <p>類別變數不能直接放進迴歸。以「是否為平台會員」為例，定義 D = 1（會員）、0（非會員）：</p>
@@ -510,47 +594,88 @@ body:not(.stage) .fsbtn{display:none}
       </details>
     </div>
 
-    <!-- ---------- 6 共線性 ---------- -->
-    <div class="panel" data-panel="6">
-      <h2>兩個自變數太像，會發生什麼事？</h2>
-      <p class="lead">拉動滑桿改變外送時間和運費的相關程度。每次都依同樣的「真實效果」重新產生 30 筆模擬訂單（b₁ = −0.6、b₂ = −0.35）。</p>
-      <div class="box">
-        <div class="sl-row"><span>x₁、x₂ 相關</span><input type="range" id="rSl" min="0" max="0.98" step="0.01" value="0.5" aria-label="外送時間與運費的相關"><output id="rOut">.50</output></div>
+    <!-- ================= 第 6 章 共線性 ================= -->
+    <div class="step" data-ch="6" data-s="1">
+      <p class="fq">兩個自變數愈像，標準誤愈<span class="num">大</span></p>
+      <div class="slot" data-for="sh6"></div>
+      <div class="box try"><h3>動手試試</h3><p>把滑桿從 0 慢慢拉到 .98，看右圖的區間愈拉愈長。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>每次都依同樣的「真實效果」（b₁ = −0.6、b₂ = −0.35）重新產生 30 筆模擬訂單。右圖虛線框是相關 = 0 時的區間：真實效果完全沒變，變的只有「估得準不準」。</p>
+      </details>
+    </div>
+
+    <div class="step" data-ch="6" data-s="2">
+      <p class="fq">立體看：地板上的點擠成<span class="num">一條線</span></p>
+      <div class="slot" data-for="sh6"></div>
+      <div class="box try"><h3>動手試試</h3><p>按「相關 .50」再按「相關 .95」，看地板上的桃紅點從一片變成一條。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>地板是外送時間和運費，桃紅點是每筆訂單在地板上的「影子」，淡桃紅色寬線是兩者的關係（山脊）。相關低時，點散成一片，平面四個方向都有資料撐著；相關高時，資料只覆蓋地板上一條窄窄的山脊，其他方向都是空的。</p>
+      </details>
+    </div>
+
+    <div class="step" data-ch="6" data-s="3">
+      <p class="fq">平面像<span class="num">蹺蹺板</span>：重抽 30 次，看平面怎麼晃</p>
+      <div class="slot" data-for="sh6"></div>
+      <div class="viewrow">
+        <button class="btn sm" data-view="ridge">沿著山脊看</button>
+        <button class="btn sm" data-view="ridgePerp">垂直山脊看</button>
+        <button class="btn sm" data-view="obl">斜上方</button>
+        <button class="btn sm" id="resBtn">換一批</button>
       </div>
-      <div class="cards2">
-        <div class="bn"><span class="lbl">變異數膨脹因子 VIF</span><b class="c-coral" id="s6vif"></b><small id="s6tol"></small></div>
-        <div class="bn"><span class="lbl">標準誤是 r = 0 時的幾倍</span><b class="c-coral" id="s6inf"></b><small>= √VIF</small></div>
-      </div>
-      <table class="anova" id="coef6"></table>
-      <div class="box warn" id="warn6" hidden><p><strong>經典現象出現了！</strong>整體 F 檢定非常顯著，兩個個別 t 檢定卻都不顯著。兩個變數「合起來」很有用，但它們太像了，資料分不出是誰的功勞，所以兩個係數都估得很不準。</p></div>
-      <h3>VIF 怎麼算？</h3>
-      <p style="text-align:center">$$\text{VIF}_j=\frac{1}{1-R_j^2}$$</p>
-      <p>R²ⱼ 是「用其他自變數預測 xⱼ」的 R²。只有兩個自變數時，R²ⱼ 就是 r²。VIF = 4 表示 bⱼ 的變異數是「完全不相關時」的 4 倍，標準誤是 2 倍。</p>
-      <h3>門檻 5 或 10？別只看門檻</h3>
-      <p>教科書和論文常用 VIF &gt; 10（較嚴格時用 5）當作共線性嚴重的經驗法則。但方法學研究提醒：</p>
-      <ul style="padding-left:1.3em;margin:4px 0">
-        <li>VIF 很高未必是災難：樣本夠大、效果夠強時，標準誤仍可能夠小（O’Brien, 2007）。</li>
-        <li>VIF 低於門檻也不能保證沒問題：模型漏掉了和自變數相關的重要變數時，VIF 可能很低，結論卻仍然有偏誤（Kalnins &amp; Praitis Hill, 2025a, 2025b）。</li>
-      </ul>
-      <p>所以報告 VIF 是好習慣，但要搭配理論、係數的正負號是否合理、信賴區間的寬度一起判斷。</p>
-      <h3>怎麼處理？</h3>
-      <p>增加樣本數；把概念重疊的變數合併成一個指標（例如因素分析）；依研究問題只留下其中一個；或改用脊迴歸（ridge regression）等方法。</p>
-      <div class="box try">
-        <h3>動手試試</h3>
-        <ol>
-          <li>把滑桿從 0 慢慢拉到 .98：左邊的點愈來愈擠成一條線，右邊的區間愈來愈長。</li>
-          <li>找出「F 顯著、兩個 t 都不顯著」大約從相關多少開始出現。</li>
-          <li>注意右圖虛線框的區間（相關 = 0 時）：真實效果完全沒變，變的只有「估得準不準」。</li>
-        </ol>
-      </div>
-      <p style="font-size:.92rem">殘差的假設檢查（線性、獨立、常態、變異數同質）和簡單迴歸相同，可回到 <a href="https://jodusocnncwiy.github.io/regression-lab/" target="_blank" rel="noopener">Jodus迴歸分析互動實驗室</a> 的「迴歸的假設」頁複習。</p>
+      <div class="box try"><h3>動手試試</h3><p>按「相關 .95」再按「相關 .50」：平面從扇形散開，收回到幾乎疊在一起。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>依同樣的真實效果重新抽 30 組樣本，每組畫一片平面（只畫地板上虛線框的範圍：外送時間、運費各自平均數 ± 約 1.5 個標準差）。相關高時，平面沿著山脊轉來轉去，像架在刀鋒上的蹺蹺板：在資料所在的山脊上，每片平面的預測都差不多，所以整體 F 很顯著；但平面往兩側傾斜的角度（b₁、b₂ 各自的值）差很多，所以個別的 t 都不顯著。</p>
+      </details>
       <details class="grad">
-        <summary>研究所延伸：容忍度與一般化的 VIF</summary>
-        <p><strong>容忍度</strong>（tolerance）= 1 − R²ⱼ = 1 / VIF，是 xⱼ 中「無法被其他自變數解釋」的比例。</p>
-        <p>係數標準誤可以寫成：</p>
+        <summary>研究所延伸：誤差曲面變成一條長山谷</summary>
+        <p>把 b₁、b₂ 當成座標，畫出 SSE 的等高線。相關低時是圓圓的碗；相關高時被壓成斜斜的長山谷，沿著谷底走 SSE 幾乎不變：b₁ 變大、b₂ 就跟著變小，兩個係數互相抵換。</p>
+        <svg class="mini" id="valley" viewBox="0 0 420 300" aria-label="b1、b2 的 SSE 等高線"></svg>
+        <p class="num" id="valleyTxt" style="font-size:.9rem"></p>
+      </details>
+    </div>
+
+    <div class="step" data-ch="6" data-s="4">
+      <p class="fq">VIF：係數的變異數被放大了<span class="num">幾倍</span>？</p>
+      <div class="slot" data-for="sh6"></div>
+      <div class="cards2">
+        <div class="bn"><span class="lbl">VIF</span><b class="c-coral" id="s6vif"></b><small id="s6tol"></small></div>
+        <div class="bn"><span class="lbl">標準誤放大</span><b class="c-coral" id="s6inf"></b><small>= √VIF</small></div>
+      </div>
+      <div class="box try"><h3>動手試試</h3><p>把 VIF 拉到 4，看標準誤是不是剛好放大 2 倍。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p style="text-align:center">$$\text{VIF}_j=\frac{1}{1-R_j^2}$$</p>
+        <p>R²ⱼ 是「用其他自變數預測 xⱼ」的 R²。只有兩個自變數時，R²ⱼ 就是 r²。</p>
+      </details>
+      <details class="grad">
+        <summary>研究所延伸：容忍度與標準誤公式</summary>
+        <p><strong>容忍度</strong>（tolerance）= 1 − R²ⱼ = 1 / VIF，是 xⱼ 中「無法被其他自變數解釋」的比例。係數標準誤可以寫成：</p>
         <p style="text-align:center">$$SE(b_j)=\frac{s_e}{s_{x_j}\sqrt{n-1}}\sqrt{\text{VIF}_j}$$</p>
-        <p>因此影響標準誤的有四件事：殘差的分散程度 s<sub>e</sub>、xⱼ 自己的分散程度、樣本數，以及 VIF。共線性只是其中之一，增加樣本數可以抵銷一部分。</p>
+        <p>影響標準誤的有四件事：殘差的分散程度、xⱼ 自己的分散程度、樣本數，以及 VIF。增加樣本數可以抵銷一部分共線性。</p>
         <p class="num" id="seForm"></p>
+      </details>
+    </div>
+
+    <div class="step" data-ch="6" data-s="5">
+      <p class="fq">F 顯著，兩個 t 卻<span class="num">都不顯著</span></p>
+      <div class="slot" data-for="sh6"></div>
+      <div class="box warn" id="warn6" hidden><p><strong>經典現象出現了！</strong>兩個變數合起來很有用，但太像了，資料分不出是誰的功勞。</p></div>
+      <div class="box try"><h3>動手試試</h3><p>相關已自動設為 .95。把滑桿往回拉，找出這個現象大約從多少開始出現。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>這就是第 5 章「F 和 t 結論可以不一樣」的極端情況，也就是上一步蹺蹺板平面的結果。很多人第一次看到會以為算錯了：其實是個別係數的標準誤被放大，t 變小。</p>
+      </details>
+    </div>
+
+    <div class="step" data-ch="6" data-s="6">
+      <p class="fq">門檻 5 或 10？<span class="num">別只看門檻</span></p>
+      <ul class="chips3">
+        <li>VIF 很高未必是災難（O’Brien, 2007）</li>
+        <li>VIF 很低也不保證沒問題（Kalnins &amp; Praitis Hill, 2025a, 2025b）</li>
+      </ul>
+      <div class="box try"><h3>動手試試</h3><p>想一想：你的研究裡，哪兩個變數可能「太像」？</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>教科書和論文常用 VIF &gt; 10（較嚴格時用 5）當作共線性嚴重的經驗法則。但樣本夠大、效果夠強時，VIF 很高標準誤仍可能夠小；模型漏掉了和自變數相關的重要變數時，VIF 可能很低，結論卻仍有偏誤。報告 VIF 是好習慣，但要搭配理論、係數正負號是否合理、信賴區間的寬度一起判斷。</p>
+        <p><strong>怎麼處理？</strong>增加樣本數；把概念重疊的變數合併成一個指標（例如因素分析）；依研究問題只留下其中一個；或改用脊迴歸（ridge regression）等方法。</p>
+        <p>殘差的假設檢查和簡單迴歸相同，可回到 <a href="https://jodusocnncwiy.github.io/regression-lab/" target="_blank" rel="noopener">Jodus迴歸分析互動實驗室</a> 的「迴歸的假設」章複習。</p>
       </details>
       <h3>參考文獻</h3>
       <div class="refs">
@@ -560,63 +685,70 @@ body:not(.stage) .fsbtn{display:none}
       </div>
     </div>
 
-    <!-- ---------- 7 論文怎麼寫 ---------- -->
-    <div class="panel" data-panel="7">
-      <h2>論文怎麼寫：把複迴歸結果寫進論文</h2>
-      <p class="lead">左邊是 APA 第七版格式的結果表和段落，數字會跟著資料即時更新。</p>
-      <div class="box try">
-        <h3>先猜一猜：這段話哪裡寫錯了？</h3>
-        <p style="font-size:.92rem;color:var(--ink2)">以 30 筆訂單的正常資料為例，下面這段有 <b>4 句</b>寫錯。點你覺得有問題的句子。</p>
-        <p class="bugpara" id="bugPara"></p>
-        <p class="feedback" id="bugFb"></p>
-        <div id="bugExp"></div>
-        <p><button class="btn" id="bugReset">重新找一次</button> <button class="btn" id="bugShow">直接看答案</button></p>
-      </div>
-      <h3>要報告哪些數字？</h3>
+    <div class="shared" id="sh6" hidden>
+      <div class="sl-row"><span>x₁、x₂ 相關</span><input type="range" id="rSl" min="0" max="0.98" step="0.01" value="0.5" aria-label="外送時間與運費的相關"><output id="rOut">.50</output></div>
+      <p style="margin:2px 0 6px"><button class="btn sm" data-r="0.5">相關 .50</button><button class="btn sm" data-r="0.95">相關 .95</button></p>
+      <table class="anova" id="coef6"></table>
+    </div>
+
+    <!-- ================= 第 7 章 論文怎麼寫 ================= -->
+    <div class="step" data-ch="7" data-s="1">
+      <p class="fq">先猜一猜：這段話哪 <span class="num">4 句</span>寫錯了？</p>
+      <p class="bugpara" id="bugPara"></p>
+      <p class="feedback" id="bugFb"></p>
+      <div id="bugExp"></div>
+      <p><button class="btn sm" id="bugReset">重新找一次</button> <button class="btn sm" id="bugShow">直接看答案</button></p>
+      <div class="box try"><h3>動手試試</h3><p>點你覺得有問題的句子。找錯一句也沒關係，會告訴你哪裡不對。</p></div>
+    </div>
+
+    <div class="step" data-ch="7" data-s="2">
+      <p class="fq">要報告哪些數字？<i>B</i> 和 β 差在哪？</p>
       <table class="anova txt">
         <thead><tr><th>數字</th><th>回答的問題</th><th>出處</th></tr></thead>
         <tbody>
-          <tr><td><i>B</i>、<i>SE</i>、95% CI</td><td>控制其他變數後，效果多大、多精確？</td><td>第 3、5 頁</td></tr>
-          <tr><td><i>t</i>(<i>df</i>)、<i>p</i></td><td>個別係數是否顯著不等於 0？</td><td>第 5 頁</td></tr>
-          <tr><td>β（標準化係數）</td><td>單位不同的變數，放在同一把尺上比較</td><td>本頁</td></tr>
-          <tr><td><i>F</i>(<i>k</i>, <i>df</i>)、<i>R</i>²、調整後 <i>R</i>²</td><td>整體模型有沒有用？解釋多少？</td><td>第 4、5 頁</td></tr>
-          <tr><td>VIF</td><td>自變數之間是否高度重疊？</td><td>第 6 頁</td></tr>
+          <tr><td><i>B</i>、<i>SE</i>、95% CI</td><td>控制其他變數後，效果多大、多精確？</td><td>第 3、5 章</td></tr>
+          <tr><td><i>t</i>(<i>df</i>)、<i>p</i></td><td>個別係數是否顯著？</td><td>第 5 章</td></tr>
+          <tr><td>β</td><td>不同單位放在同一把尺上比較</td><td>本章</td></tr>
+          <tr><td><i>F</i>、<i>R</i>²、調整後 <i>R</i>²</td><td>整體模型有沒有用？</td><td>第 4、5 章</td></tr>
+          <tr><td>VIF</td><td>自變數是否高度重疊？</td><td>第 6 章</td></tr>
         </tbody>
       </table>
-      <div class="box wash">
-        <p><strong>B 和 β 要分清楚。</strong>外送時間的單位是「分鐘」，運費是「元」，<i>B</i> 的大小不能直接比。β 是把所有變數換成標準分數後的係數，意思是「x 增加 1 個標準差，y 改變幾個標準差」。要比較時看 β，但 β 也會受樣本變異和共線性影響，不能當成絕對的「重要性排名」。</p>
-      </div>
-      <h3>數字的格式規則（APA 第七版）</h3>
+      <div class="box try"><h3>動手試試</h3><p>點左邊表格裡的 VIF，按「前往」回去複習它的出處。</p></div>
+      <details class="more"><summary>看說明</summary>
+        <p>外送時間的單位是「分鐘」，運費是「元」，<i>B</i> 的大小不能直接比。β 是把所有變數換成標準分數後的係數：x 增加 1 個標準差，y 改變幾個標準差。要比較時看 β，但它也會受樣本變異和共線性影響，不能當成絕對的「重要性排名」。</p>
+      </details>
+    </div>
+
+    <div class="step" data-ch="7" data-s="3">
+      <p class="fq">數字的格式規則（APA 第七版）</p>
       <ol class="rules">
-        <li>統計符號用<strong>斜體</strong>：<i>B</i>、<i>SE</i>、<i>t</i>、<i>F</i>、<i>p</i>、<i>R</i>²；希臘字母 β 不用斜體。</li>
-        <li>不可能大於 1 的數值<strong>不加前導 0</strong>：<i>p</i> = .002、<i>R</i>² = .67、β = −.50；可能大於 1 的要加：<i>B</i> = −0.60。</li>
-        <li><i>p</i> &lt; .001 時照寫，<strong>不寫 <i>p</i> = .000</strong>。</li>
-        <li>檢定統計量要附<strong>自由度</strong>：<i>F</i>(2, 27)、<i>t</i>(27)。</li>
-        <li>信賴區間寫成 95% CI [−0.91, −0.28]，用方括號；負號用 −。</li>
+        <li>統計符號用斜體：<i>B</i>、<i>SE</i>、<i>t</i>、<i>F</i>、<i>p</i>、<i>R</i>²；β 不用斜體</li>
+        <li>不可能大於 1 的不加前導 0：<i>p</i> = .002、β = −.50</li>
+        <li><i>p</i> &lt; .001 照寫，不寫 <i>p</i> = .000</li>
+        <li>附自由度：<i>F</i>(2, 27)、<i>t</i>(27)</li>
+        <li>信賴區間用方括號：95% CI [−0.91, −0.28]</li>
       </ol>
-      <h3>常見錯誤對照</h3>
+      <div class="box try"><h3>動手試試</h3><p>對照左邊的表格和段落，每條規則各找一個例子。</p></div>
+    </div>
+
+    <div class="step" data-ch="7" data-s="4">
+      <p class="fq">常見錯誤對照</p>
       <table class="anova txt">
         <thead><tr><th>✗ 容易寫錯</th><th>✓ 建議寫法</th></tr></thead>
         <tbody>
-          <tr><td>外送時間每多 1 分鐘，滿意度降低 0.60 分</td><td>在運費相同的情況下，外送時間每多 1 分鐘，滿意度<strong>平均</strong>降低 0.60 分</td></tr>
-          <tr><td>|<i>B</i>| 比較大，所以影響比較大</td><td>比較 β，並說明只是在這個樣本中的相對大小</td></tr>
-          <tr><td>VIF &lt; 10，所以沒有共線性問題</td><td>VIF 皆為 1.34，自變項間的重疊程度低；並交代理論與係數方向是否合理</td></tr>
-          <tr><td>模型可以解釋 65% 的顧客</td><td>滿意度的變異中，約 67% 可由兩個自變項解釋（調整後 <i>R</i>² = .65）</td></tr>
+          <tr><td>外送時間每多 1 分鐘，滿意度降低 0.60 分</td><td>在運費相同時，外送時間每多 1 分鐘，滿意度<strong>平均</strong>降低 0.60 分</td></tr>
+          <tr><td>|<i>B</i>| 比較大，所以影響比較大</td><td>比較 β，並說明只是本樣本中的相對大小</td></tr>
+          <tr><td>VIF &lt; 10，所以沒有共線性問題</td><td>自變項間的重疊程度低；並交代理論與係數方向</td></tr>
+          <tr><td>模型可以解釋 65% 的顧客</td><td>滿意度的變異中，約 67% 可由兩個自變項解釋</td></tr>
         </tbody>
       </table>
-      <div class="box try">
-        <h3>動手試試</h3>
-        <ol>
-          <li>點左下方「運費無關」：範例段落會自動改寫，運費那一句變成「未達顯著」。</li>
-          <li>點表格裡的 VIF，看看它是第幾頁算出來的，按「前往」回去複習。</li>
-        </ol>
-      </div>
+      <div class="box try"><h3>動手試試</h3><p>按 <button class="btn sm" data-preset="fee0">運費無關</button>：左邊段落自動改寫，運費那一句變成「未達顯著」。</p></div>
       <details class="grad">
         <summary>研究所延伸：英文寫法與報告細節</summary>
         <p><strong>英文 APA 範例</strong>（隨資料更新）：</p>
         <p class="para en" id="apaParaEn"></p>
-        <p><strong>半淨相關平方 sr²</strong>：想說明「某變數獨特解釋了多少變異」時，報告 sr²（第 3 頁研究所延伸）比 β 更直接。</p>
-        <p><strong>控制變數</strong>：論文常把人口統計變數當作控制變數先放入（階層迴歸，第 4 頁研究所延伸），再看主要自變項的 ΔR²。</p>
+        <p><strong>半淨相關平方 sr²</strong>：想說明「某變數獨特解釋了多少變異」時，報告 sr²（第 3 章第 3 步）比 β 更直接。</p>
+        <p><strong>控制變數</strong>：論文常把人口統計變數當作控制變數先放入（階層迴歸，第 4 章第 2 步），再看主要自變項的 ΔR²。</p>
       </details>
       <h3>參考文獻</h3>
       <div class="refs">
@@ -626,17 +758,23 @@ body:not(.stage) .fsbtn{display:none}
       </div>
     </div>
 
-    <!-- ---------- 8 自我檢測 ---------- -->
-    <div class="panel quiz" data-panel="8">
+    <!-- ================= 第 8 章 自我檢測 ================= -->
+    <div class="step quiz" data-ch="8" data-s="1">
       <h2>自我檢測</h2>
       <p class="lead">選一個答案，馬上就會看到解析。第 1、3、5 題很多人第一次會選錯，錯了也沒關係，看解析就好。</p>
       <div id="quizBox"></div>
       <div class="qfoot"><p class="score" id="score"></p><button class="btn" id="quizReset">重新作答</button></div>
     </div>
+
+    <!-- ===== 右欄底部 ===== -->
+    <div class="sidefoot">
+      <p id="hint2d">點空白處新增（運費取平均）・拖曳移動・點兩下刪除・→ 下一步 <button class="btn sm" id="delMode" aria-pressed="false">刪除模式（觸控用）</button></p>
+      <p id="hint3d" hidden>拖曳空白處旋轉・拖曳資料點上下改滿意度・→ 下一步</p>
+      <p><button class="btn sm" data-preset="base" id="resetData">↺ 回到原始資料</button>　教學用資料：外送平台 30 筆訂單的外送時間、運費與滿意度為虛構數字，僅供課堂示範。</p>
+    </div>
   </section>
 </main>
 
-<footer>教學用資料：外送平台 30 筆訂單的外送時間、運費與滿意度為虛構數字，僅供課堂示範。</footer>
 </div>
 
 <script>
@@ -745,7 +883,7 @@ const PRESETS={base:[.5,-.6,-.35],collin:[.95,-.6,-.35],supp:[.5,-.6,.3],fee0:[.
 const PRESET_NAME={base:'正常',collin:'高度共線',supp:'抑制效果',fee0:'運費無關',none:'毫無關係',slider:'滑桿模擬',edit:'已修改'};
 
 /* ================= 狀態 ================= */
-const st={pts:genData(...PRESETS.base),preset:'base',tab:1,revealed:false,guess:null,focus:'x1',p3view:'raw',noiseK:0,rS:.5,delMode:false,sel:null,dX1:null,dX2:null,dY:null};
+const st={pts:genData(...PRESETS.base),preset:'base',tab:1,ch:1,s:1,resSeed:1,revealed:false,guess:null,focus:'x1',p3view:'raw',noiseK:0,rS:.5,delMode:false,sel:null,dX1:null,dX2:null,dY:null};
 function niceDom(arr,opt={}){
   if(arr.length<2){return {x0:0,x1:100,s:20};}
   let lo=Math.min(...arr),hi=Math.max(...arr);
@@ -812,7 +950,7 @@ function render(){
   else if(t===2)draw3D(S);
   else if(t===4)drawR2(S);
   else if(t===5)drawFT(S);
-  else if(t===6)drawColl(S);
+  else if(t===6){if(st.s===2||st.s===3)draw3D(S);else drawColl(S);}
   updatePanels(S);
 }
 function ptsLayer(fx,colorBy){
@@ -830,16 +968,17 @@ function draw2Dscatter(S){
     const dx=f==='x1'?st.dX1:st.dX2;setMap(dx,st.dY);
     g+=axes(LBL[f],LBL.y);
     g+='<g clip-path="url(#plotClip)">';
-    const showLines=S.ok&&(t===3||st.revealed);
+    const showSimple=S.ok,showLines=S.ok&&(t===3||(st.revealed&&st.s>=2));
+    if(showSimple){const s=f==='x1'?S.s1:S.s2;g+=clipLine(s.b[0],s.b[1],'#555B7A',3,'stroke-dasharray="9 7"');}
     if(showLines){
-      const s=f==='x1'?S.s1:S.s2,bf=S.m.b[f==='x1'?1:2],bo=S.m.b[f==='x1'?2:1],mo=f==='x1'?S.mx2:S.mx1;
-      g+=clipLine(s.b[0],s.b[1],'#555B7A',3,'stroke-dasharray="9 7"');
+      const bf=S.m.b[f==='x1'?1:2],bo=S.m.b[f==='x1'?2:1],mo=f==='x1'?S.mx2:S.mx1;
       g+=clipLine(S.m.b[0]+bo*mo,bf,'#6C4BEF',3.8);
     }
     g+='</g>';
-    const colorBy=(t===3||st.revealed)?o:null;
+    const colorBy=(t===3||(t===1&&st.s===3))?o:null;
     g+=ptsLayer(p=>p[f],colorBy);
     if(colorBy)g+=gradLegend(o==='x2'?'運費':'外送時間',o==='x2'?'低':'短',o==='x2'?'高':'長');
+    if(showSimple&&!showLines){const s=f==='x1'?S.s1:S.s2;g+=`<text x="${M.l+12}" y="${H-M.b-14}" font-size="18" font-weight="700" fill="#555B7A">簡單迴歸斜率 ${fmt(s.b[1],2)}</text>`;}
     if(showLines){
       const s=f==='x1'?S.s1:S.s2,bf=S.m.b[f==='x1'?1:2];
       g+=`<text x="${M.l+12}" y="${H-M.b-40}" font-size="17" font-weight="700" fill="#555B7A">簡單迴歸斜率 ${fmt(s.b[1],2)}</text>`;
@@ -877,6 +1016,7 @@ function pj(u,v,w){
 const P=(x1,x2,y)=>pj(...w3(x1,x2,y));
 function viewTarget(name,S){
   if(name==='obl')return {...VIEW_OBL};
+  if((name==='ridge'||name==='ridgePerp')&&S&&S.ok){const a=st.dX1,b=st.dX2,du=2/(a.x1-a.x0),dv=S.d21.b[1]*2/(b.x1-b.x0),th=Math.atan2(du,dv);return name==='ridge'?{th,ph:0.06}:{th:th+Math.PI/2,ph:0.35};}
   if(name==='front')return {th:0,ph:0.02};
   if(name==='top')return {th:0,ph:Math.PI/2-0.02};
   if(!S||!S.ok)return {...VIEW_OBL};
@@ -910,7 +1050,8 @@ function draw3D(S){
   const ox2=(x2Edge===b.x0?-1:1)*(b.x1-b.x0),ox1=(x1Edge===a.x0?-1:1)*(a.x1-a.x0);
   const k=1/Math.max(.35,Math.abs(sp));
   const cth=Math.cos(V3.th),sth=Math.sin(V3.th),along=V3.mode==='along1'||V3.mode==='along2';
-  const showX1=!along&&Math.hypot(cth,sth*sp)>0.3, showX2=!along&&Math.hypot(sth,cth*sp)>0.3;
+  const hideT=along||(st.ch===6&&V3.mode==='ridge');
+  const showX1=!hideT&&Math.hypot(cth,sth*sp)>0.3, showX2=!hideT&&Math.hypot(sth,cth*sp)>0.3;
   if(showX1){
     for(let v=Math.ceil(a.x0/a.s)*a.s;v<=a.x1+1e-9;v+=a.s){const p=P(v,x2Edge+ox2*0.06*k,c.x0);lab+=`<text x="${p.x}" y="${p.y+6}" text-anchor="middle" font-size="15" fill="#7C819C">${+v.toFixed(4)}</text>`;}
     const p=P((a.x0+a.x1)/2,x2Edge+ox2*0.17*k,c.x0);lab+=`<text x="${p.x}" y="${p.y+8}" text-anchor="middle" font-size="16" font-weight="700" fill="#555B7A">外送時間（分）</text>`;}
@@ -929,12 +1070,27 @@ function draw3D(S){
   }
   if(!S.ok){layer3.innerHTML=g+lab+'<text x="340" y="40" text-anchor="middle" font-size="18" fill="#7C819C">需要至少 4 筆資料</text>';return;}
   const m=S.m,yh=(u,v)=>m.b[0]+m.b[1]*u+m.b[2]*v;
-  const showPlane=$('show3plane').checked,showRes=$('show3res').checked;
+  const c6=st.ch===6,showPlane=c6?st.s===2:$('show3plane').checked,showRes=c6?false:$('show3res').checked;
+  const clipH=(pg,fn)=>{const out=[];for(let i=0;i<pg.length;i++){const A=pg[i],B=pg[(i+1)%pg.length],fa=fn(A),fb=fn(B);if(fa>=0)out.push(A);if((fa>=0)!==(fb>=0)){const t=fa/(fa-fb);out.push([A[0]+t*(B[0]-A[0]),A[1]+t*(B[1]-A[1])]);}}return out;};
+  let extra='';
+  if(c6){
+    // 地板上的影子＋山脊
+    const d=S.d21.b;let sh='';
+    for(const p of st.pts){const q=P(p.x1,p.x2,p.y),f=P(p.x1,p.x2,c.x0);sh+=`<line x1="${q.x}" y1="${q.y}" x2="${f.x}" y2="${f.y}" stroke="#A9A5C8" stroke-dasharray="3 3"/><circle cx="${f.x}" cy="${f.y}" r="4.5" fill="#D61FA3" fill-opacity=".75"/>`;}
+    const rid=[];for(let i=0;i<=60;i++){const u=a.x0+(a.x1-a.x0)*i/60,v=d[0]+d[1]*u;if(v>=b.x0&&v<=b.x1)rid.push(P(u,v,c.x0));}
+    if(rid.length>1)sh=`<path d="M${rid.map(q=>q.x.toFixed(1)+' '+q.y.toFixed(1)).join('L')}" stroke="#D61FA3" stroke-width="10" stroke-opacity=".18" fill="none" stroke-linecap="round"/>`+sh;
+    extra+=sh;
+    if(st.s===3){
+      for(const bb of resamples().planes){const f=(u,v)=>bb[0]+bb[1]*u+bb[2]*v;
+        let pg=[[21,10],[53,10],[53,60],[21,60]];pg=clipH(pg,q=>f(q[0],q[1])-c.x0);pg=clipH(pg,q=>c.x1-f(q[0],q[1]));
+        if(pg.length>2)extra+=`<polygon points="${pg.map(([u,v])=>{const q=P(u,v,f(u,v));return q.x.toFixed(1)+','+q.y.toFixed(1);}).join(' ')}" fill="#6C4BEF" fill-opacity=".03" stroke="#6C4BEF" stroke-opacity=".5" stroke-width="1.4"/>`;}
+      const fr=[[21,10],[53,10],[53,60],[21,60]].map(([u,v])=>P(u,v,c.x0));extra=`<polygon points="${fr.map(q=>q.x.toFixed(1)+','+q.y.toFixed(1)).join(' ')}" fill="none" stroke="#555B7A" stroke-dasharray="6 5" stroke-width="1.5"/>`+extra;
+    }
+  }
   // 平面
   let plane='';
   if(showPlane){
     let poly=[[a.x0,b.x0],[a.x1,b.x0],[a.x1,b.x1],[a.x0,b.x1]];
-    const clipH=(pg,fn)=>{const out=[];for(let i=0;i<pg.length;i++){const A=pg[i],B=pg[(i+1)%pg.length],fa=fn(A),fb=fn(B);if(fa>=0)out.push(A);if((fa>=0)!==(fb>=0)){const t=fa/(fa-fb);out.push([A[0]+t*(B[0]-A[0]),A[1]+t*(B[1]-A[1])]);}}return out;};
     poly=clipH(poly,q=>yh(q[0],q[1])-c.x0);poly=clipH(poly,q=>c.x1-yh(q[0],q[1]));
     const C=poly.map(([u,v])=>P(u,v,yh(u,v)));
     const inPl=(u,v)=>{const z=yh(u,v);return z>=c.x0-1e-9&&z<=c.x1+1e-9;};
@@ -948,12 +1104,19 @@ function draw3D(S){
     const q=P(p.x1,p.x2,p.y),qh=P(p.x1,p.x2,yh(p.x1,p.x2)),sel=st.sel===p.id;
     let s='';
     if(showRes)s+=`<line x1="${q.x}" y1="${q.y}" x2="${qh.x}" y2="${qh.y}" stroke="#D61FA3" stroke-width="2.2"/>`;
-    s+=`<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${sel?9:6.5}" fill="#0A1045" stroke="#fff" stroke-width="1.6"/>`;
+    const fade=st.s===4&&st.sel&&!sel?' fill-opacity=".28" stroke-opacity=".28"':'';
+    if(fade&&showRes)s=s.replace('stroke="#D61FA3"','stroke="#D61FA3" stroke-opacity=".2"');
+    s+=`<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${sel?9:6.5}" fill="#0A1045" stroke="#fff" stroke-width="1.6"${fade}/>`;
     if(sel)s+=`<circle cx="${q.x}" cy="${q.y}" r="13" fill="none" stroke="#0A1045" stroke-width="2"/>`;
     (showPlane&&q.d>qh.d?back:front).push({d:q.d,s});
   }
   back.sort((u,v)=>v.d-u.d);front.sort((u,v)=>v.d-u.d);
-  g+=back.map(i=>i.s).join('')+plane+front.map(i=>i.s).join('');
+  g+=extra+back.map(i=>i.s).join('')+plane+front.map(i=>i.s).join('');
+  if(c6){
+    const t=st.s===2?`地板上的桃紅點＝每筆訂單的外送時間與運費（r = ${noLead(fmt(S.r12,2))}）`:`30 組重抽樣本的迴歸平面（r = ${noLead(fmt(st.rS,2))}）`;
+    lab+=`<rect x="90" y="10" width="500" height="34" rx="17" fill="#F3F0FF"/><text class="nostroke" x="340" y="33" text-anchor="middle" font-size="17" font-weight="700" fill="#4B32B8">${t}</text>`;
+    if(V3.mode==='ridge')lab+=`<text x="340" y="66" text-anchor="middle" font-size="16" font-weight="700" fill="#A3127B">沿著山脊看：平面繞著同一條軸轉來轉去</text>`;
+  }
   if(along){
     const j=V3.mode==='along2'?1:2,key=j===1?'x1':'x2',dd=j===1?a:b,mid=j===1?(b.x0+b.x1)/2:(a.x0+a.x1)/2;
     const sx=v=>j===1?P(v,mid,c.x0).x:P(mid,v,c.x0).x;
@@ -969,7 +1132,7 @@ function draw3D(S){
   layer3.innerHTML=g+lab;
 }
 
-/* ================= 第 4 頁：R² 折線 ================= */
+/* ================= 第 4 章：R² 折線 ================= */
 function noiseCols(k){return NOISE.slice(0,k).map(nv=>st.pts.map(p=>nv.v[p.k%30]));}
 function r2seq(){
   const y=st.pts.map(p=>p.y),x1=st.pts.map(p=>p.x1),x2=st.pts.map(p=>p.x2),out=[];
@@ -991,7 +1154,7 @@ function drawR2(S){
   const K=st.noiseK;
   g+=`<rect x="${X(K)-16}" y="${M.t}" width="32" height="${H-M.t-M.b}" fill="#F9E900" fill-opacity=".18"/>`;
   const path=key=>{let d='';for(let k=0;k<=K;k++)if(seq[k])d+=(d?'L':'M')+X(k)+' '+Y(seq[k][key]);return d;};
-  g+=`<path d="${path('R2')}" fill="none" stroke="#6C4BEF" stroke-width="3.5"/><path d="${path('adj')}" fill="none" stroke="#D61FA3" stroke-width="3.5"/>`;
+  g+=`<path d="${path('R2')}" fill="none" stroke="#6C4BEF" stroke-width="3.5"/><path d="${path('adj')}" fill="none" stroke="#D61FA3" stroke-width="3.5" opacity="${st.s===1?.28:1}"/>`;
   for(let k=0;k<=K;k++)if(seq[k]){g+=`<circle cx="${X(k)}" cy="${Y(seq[k].R2)}" r="6" fill="#6C4BEF" stroke="#fff" stroke-width="2"/><circle cx="${X(k)}" cy="${Y(seq[k].adj)}" r="6" fill="#D61FA3" stroke="#fff" stroke-width="2"/>`;}
   const c=seq[K];
   if(c){const fl=K>7,an=fl?'end':'start',ox=X(K)+(fl?-14:14);
@@ -1002,7 +1165,7 @@ function drawR2(S){
   layer.innerHTML=g;
 }
 
-/* ================= 第 5 頁：F 分配與信賴區間 ================= */
+/* ================= 第 5 章：F 分配與信賴區間 ================= */
 function drawFT(S){
   let g='';
   if(!S.ok){layer.innerHTML='<text x="340" y="235" text-anchor="middle" font-size="18" fill="#7C819C">需要至少 4 筆資料</text>';return;}
@@ -1024,6 +1187,7 @@ function drawFT(S){
   if(F<=Fmax){g+=`<line x1="${fx(F)}" x2="${fx(F)}" y1="${top.t+28}" y2="${top.b}" stroke="#6C4BEF" stroke-width="4"/><text x="${fx(F)+(F>Fmax*.7?-8:8)}" y="${top.t+50}" text-anchor="${F>Fmax*.7?'end':'start'}" font-size="18" font-weight="900" fill="#4B32B8">F = ${fmt(F,2)}</text>`;}
   else{g+=`<line x1="${top.r-4}" x2="${top.r-4}" y1="${top.t+28}" y2="${top.b}" stroke="#6C4BEF" stroke-width="4"/><text x="${top.r-12}" y="${top.t+50}" text-anchor="end" font-size="18" font-weight="900" fill="#4B32B8">F = ${fmt(F,2)} →（在很遠的右邊）</text>`;}
   g+=`<text x="${top.r-14}" y="${top.t+80}" text-anchor="end" font-size="16" font-weight="700" fill="${m.pF<.05?'#4B32B8':'#A3127B'}">${peq(m.pF)}：${m.pF<.05?'整體顯著':'整體不顯著'}</text>`;
+  g=`<g opacity="${st.s===2?.28:1}">`+g+'</g><g opacity="'+(st.s===1?.28:1)+'">';
   // 下：信賴區間
   const bot={l:150,r:640,t:270,b:430};
   const lo=Math.min(0,m.ciL[1],m.ciL[2]),hi=Math.max(0,m.ciU[1],m.ciU[2]),pad=(hi-lo)*.12||.5,a=lo-pad,b=hi+pad;
@@ -1039,10 +1203,46 @@ function drawFT(S){
     g+=`<text x="${qx(m.ciL[j])}" y="${yy-14}" text-anchor="middle" font-size="14" font-weight="700" fill="${sig?'#4B32B8':'#7C819C'}">${fmt(m.ciL[j],2)}</text><text x="${qx(m.ciU[j])}" y="${yy-14}" text-anchor="middle" font-size="14" font-weight="700" fill="${sig?'#4B32B8':'#7C819C'}">${fmt(m.ciU[j],2)}</text>`;
     g+=`<text x="${qx(m.b[j])}" y="${yy+30}" text-anchor="middle" font-size="15" fill="#555B7A">t = ${fmt(m.t[j],2)}，${peq(m.p[j])}</text>`;
   });
-  layer.innerHTML=g;
+  g+='</g>';layer.innerHTML=g;
 }
 
-/* ================= 第 6 頁：共線性 ================= */
+/* ================= 共線性：重抽 30 組 ================= */
+function mulberry(a){return ()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
+let _res=null;
+function resamples(){
+  const key=st.rS+'|'+st.resSeed;if(_res&&_res.key===key)return _res;
+  const r=mulberry(st.resSeed*7919+13),gs=()=>{let u=0;while(u===0)u=r();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*r());};
+  const b1=-.6,b2=-.35,b0=72-b1*37-b2*35,q=Math.sqrt(1-st.rS*st.rS),planes=[],sets=[];
+  for(let k=0;k<30;k++){const x1=[],x2=[],y=[];
+    for(let i=0;i<30;i++){const z1=gs(),z2=gs(),e=gs(),a=clamp(Math.round(37+11*z1),15,60),c=clamp(Math.round(35+17*(st.rS*z1+q*z2)),0,80);x1.push(a);x2.push(c);y.push(clamp(Math.round(b0+b1*a+b2*c+7.5*e),0,100));}
+    const m=ols(y,[x1,x2]);if(m.ok){planes.push(m.b);sets.push({x1,x2,y});}}
+  _res={key,planes,sets};return _res;
+}
+function drawValley(S){
+  const v=$('valley');if(!v)return;
+  const m=S.m,box={l:74,r:410,t:16,b:250},B1=[-2.4,1.2],B2=[-1.5,0.8];
+  const X=t=>box.l+(t-B1[0])/(B1[1]-B1[0])*(box.r-box.l),Y=t=>box.b-(t-B2[0])/(B2[1]-B2[0])*(box.b-box.t);
+  const x1=st.pts.map(p=>p.x1),x2=st.pts.map(p=>p.x2),m1=mean(x1),m2=mean(x2);
+  let a11=0,a12=0,a22=0;x1.forEach((u,i)=>{const d1=u-m1,d2=x2[i]-m2;a11+=d1*d1;a12+=d1*d2;a22+=d2*d2;});
+  const tr=a11+a22,det=a11*a22-a12*a12,l1=tr/2+Math.sqrt(tr*tr/4-det),l2=tr/2-Math.sqrt(tr*tr/4-det);
+  const ang=Math.atan2(l1-a11,a12),c95=2*m.MSE*fCrit(2,m.dfE);
+  let g=`<defs><clipPath id="vclip"><rect x="${box.l}" y="${box.t}" width="${box.r-box.l}" height="${box.b-box.t}"/></clipPath></defs>`;
+  for(let t=-2;t<=1;t+=1)g+=`<line x1="${X(t)}" x2="${X(t)}" y1="${box.t}" y2="${box.b}" stroke="#F0EDF9"/><text x="${X(t)}" y="${box.b+20}" text-anchor="middle" font-size="18" fill="#7C819C">${fmtTick(t)}</text>`;
+  for(let t=-1.5;t<=0.51;t+=.5)g+=`<line x1="${box.l}" x2="${box.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="#F0EDF9"/><text x="${box.l-6}" y="${Y(t)+6}" text-anchor="end" font-size="18" fill="#7C819C">${fmtTick(t)}</text>`;
+  g+='<g clip-path="url(#vclip)">';
+  [[2.25,'.25'],[1,'.6'],[.25,'.9']].forEach(([k,op])=>{const c=c95*k,ra=Math.sqrt(c/l1),rb=Math.sqrt(c/l2);let d='';
+    for(let i=0;i<=90;i++){const th=2*Math.PI*i/90,u=ra*Math.cos(th),w=rb*Math.sin(th),p1=m.b[1]+u*Math.cos(ang)-w*Math.sin(ang),p2=m.b[2]+u*Math.sin(ang)+w*Math.cos(ang);d+=(i?'L':'M')+X(p1).toFixed(1)+' '+Y(p2).toFixed(1);}
+    g+=`<path d="${d}Z" fill="#6C4BEF" fill-opacity="${k===1?.12:0}" stroke="#6C4BEF" stroke-opacity="${op}" stroke-width="${k===1?2.5:1.5}"/>`;});
+  for(const bb of resamples().planes)g+=`<circle cx="${X(bb[1])}" cy="${Y(bb[2])}" r="4" fill="#D61FA3" fill-opacity=".7"/>`;
+  g+=`<path d="M${X(-.6)-7} ${Y(-.35)}h14M${X(-.6)} ${Y(-.35)-7}v14" stroke="#0A1045" stroke-width="2.5"/>`;
+  g+='</g>';
+  g+=`<text x="${(box.l+box.r)/2}" y="${box.b+44}" text-anchor="middle" font-size="19" fill="#555B7A">b₁（外送時間）</text><text transform="translate(14 ${(box.t+box.b)/2}) rotate(-90)" text-anchor="middle" font-size="19" fill="#555B7A">b₂（運費）</text>`;
+  v.innerHTML=g;
+  const cr=m.inv[1][2]/Math.sqrt(m.inv[1][1]*m.inv[2][2]);
+  $('valleyTxt').innerHTML=`紫色橢圓：SSE 的等高線（粗線＝b₁、b₂ 的 95% 聯合信賴區域）；桃紅點：30 組重抽的 (b₁, b₂)；＋：真實值。目前資料的 b₁、b₂ 估計值相關 = ${fmt(cr,2)}（兩個自變數時約等於 −r = ${fmt(-S.r12,2)}）。`;
+}
+
+/* ================= 第 6 章：共線性 ================= */
 let _ref0=null;
 function REF0(){if(!_ref0){const d=genData(0,-.6,-.35);_ref0=ols(d.map(p=>p.y),[d.map(p=>p.x1),d.map(p=>p.x2)]);}return _ref0;}
 function drawColl(S){
@@ -1093,7 +1293,7 @@ function updatePanels(S){
   if(!S.ok){return;}
   const m=S.m;
   // 1
-  $('g1simple').textContent=fmt(S.s1.b[1],2);$('g1simpleAbs').textContent=fmt(Math.abs(S.s1.b[1]),2);
+  $('g1simple').textContent=`斜率 ${fmt(S.s1.b[1],2)} 分`;$('g1simpleAbs').textContent=fmt(Math.abs(S.s1.b[1]),2);
   $('r1s').textContent=`斜率 ${fmt(S.s1.b[1],2)}`;$('r1m').textContent=`b₁ = ${fmt(m.b[1],2)}`;$('r1r12').textContent=noLead(fmt(S.r12,2));
   $('ovbTxt').innerHTML=`目前資料：b₁ + b₂ × d₂₁ = ${fmt(m.b[1],3)} + (${fmt(m.b[2],3)}) × ${fmt(S.d21.b[1],3)} = ${fmt(m.b[1]+m.b[2]*S.d21.b[1],3)}，正好等於簡單迴歸的斜率 ${fmt(S.s1.b[1],3)}。`;
   // 2
@@ -1139,6 +1339,7 @@ function updatePanels(S){
   $('coef6').innerHTML=coefTable(m,true);
   $('warn6').hidden=!(m.pF<.05&&m.p[1]>=.05&&m.p[2]>=.05);
   $('seForm').innerHTML=`b₁：${fmt(m.se_e,2)} ÷ (${fmt(S.sx1,2)} × √${S.n-1}) × √${fmt(S.vif,2)} = ${fmt(m.se_e/(S.sx1*Math.sqrt(S.n-1))*Math.sqrt(S.vif),3)}，和表中的 SE(b₁) = ${fmt(m.se[1],3)} 相同。`;
+  if(st.ch===6&&st.s===3)drawValley(S);
   // 7
   renderApa(S);
 }
@@ -1199,13 +1400,13 @@ svg.addEventListener('pointerdown',ev=>{
   if(st.delMode){if(hit){st.pts=st.pts.filter(q=>q!==hit);st.preset='edit';render();}return;}
   const now=performance.now();
   if(hit&&lastTap.id===hit.id&&now-lastTap.t<400){st.pts=st.pts.filter(q=>q!==hit);if(st.sel===hit.id)st.sel=null;st.preset='edit';lastTap={id:null,t:0};render();return;}
-  if(hit){lastTap={id:hit.id,t:now};drag=hit;st.sel=hit.id;svg.setPointerCapture(ev.pointerId);render();return;}
+  if(hit){lastTap={id:hit.id,t:now,x:ev.clientX,y:ev.clientY};drag=hit;st.sel=hit.id;svg.setPointerCapture(ev.pointerId);render();return;}
   if(p.x<M.l||p.x>W-M.r||p.y<M.t||p.y>H-M.b)return;
   const S=analyze(st.pts),f=fKey(),o=f==='x1'?'x2':'x1';
   const np={id:++uid,k:uid%30};np[f]=Math.round(MAP.iX(p.x));np[o]=Math.round(f==='x1'?(S.mx2??35):(S.mx1??37));np.y=Math.round(MAP.iY(p.y));
-  st.pts.push(np);st.sel=np.id;drag=np;st.preset='edit';lastTap={id:np.id,t:performance.now()};svg.setPointerCapture(ev.pointerId);render();
+  st.pts.push(np);st.sel=np.id;drag=np;st.preset='edit';lastTap={id:np.id,t:performance.now(),x:ev.clientX,y:ev.clientY};svg.setPointerCapture(ev.pointerId);render();
 });
-svg.addEventListener('pointermove',ev=>{if(!drag)return;const p=svgPt(svg,ev),f=fKey();
+svg.addEventListener('pointermove',ev=>{if(!drag)return;if(lastTap.id&&Math.hypot(ev.clientX-(lastTap.x??ev.clientX),ev.clientY-(lastTap.y??ev.clientY))>6)lastTap={id:null,t:0};const p=svgPt(svg,ev),f=fKey();
   const cx=clamp(p.x,M.l,W-M.r),cy=clamp(p.y,M.t,H-M.b);
   drag[f]=Math.max(0,Math.round(MAP.iX(cx)));drag.y=clamp(Math.round(MAP.iY(cy)),0,100);st.preset='edit';render();});
 const endDrag=()=>{drag=null;};
@@ -1218,7 +1419,7 @@ svg3.addEventListener('pointerdown',ev=>{
   const p=svgPt(svg3,ev);let hit=null,bd=14;
   for(const q of st.pts){const s=P(q.x1,q.x2,q.y),d=Math.hypot(s.x-p.x,s.y-p.y);if(d<bd){bd=d;hit=q;}}
   cancelAnimationFrame(V3.anim);
-  if(hit&&Math.abs(Math.cos(V3.ph))>0.2){d3={pt:hit,y0:hit.y,sy:p.y};st.sel=hit.id;}
+  if(hit&&st.ch!==6&&Math.abs(Math.cos(V3.ph))>0.2){d3={pt:hit,y0:hit.y,sy:p.y};st.sel=hit.id;}
   else{d3={rot:true,sx:p.x,sy:p.y,th:V3.th,ph:V3.ph};if(hit)st.sel=hit.id;svg3.classList.add('dragging');}
   svg3.setPointerCapture(ev.pointerId);render();
 });
@@ -1238,12 +1439,14 @@ function loadPreset(k){
   refit();
 }
 document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>loadPreset(b.dataset.preset)));
-$('rSl').addEventListener('input',e=>{st.rS=+e.target.value;$('rOut').textContent=noLead(st.rS.toFixed(2));st.pts=genData(st.rS,-.6,-.35);st.preset='slider';refit();});
+function setR(r){st.rS=r;$('rSl').value=r;$('rOut').textContent=noLead(r.toFixed(2));st.pts=genData(r,-.6,-.35);st.preset='slider';refit();}
+$('rSl').addEventListener('input',e=>setR(+e.target.value));
+document.querySelectorAll('[data-r]').forEach(b=>b.addEventListener('click',()=>{setR(+b.dataset.r);if(st.ch===6&&st.s===3)goView('ridge');}));
+$('resBtn').onclick=()=>{st.resSeed++;render();};
 $('noiseAdd').onclick=()=>{st.noiseK=Math.min(10,st.noiseK+1);render();};
 $('noiseDel').onclick=()=>{st.noiseK=Math.max(0,st.noiseK-1);render();};
 $('noiseReset').onclick=()=>{st.noiseK=0;render();};
 $('focusSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.focus=b.dataset.f;$('focusSeg').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));render();});
-$('viewSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.p3view=b.dataset.v;$('viewSeg').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));$('hint2d').hidden=!canDrag2();render();});
 $('guessOpts').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;const S=analyze(st.pts);if(!S.ok)return;
   const g=+b.dataset.g;st.guess=g;st.revealed=true;
@@ -1254,24 +1457,24 @@ $('guessOpts').addEventListener('click',e=>{
   $('afterReveal').hidden=false;render();
 });
 
-/* ================= 第 7 頁：論文 ================= */
+/* ================= 第 7 章：論文 ================= */
 const a2=v=>fmt(v,2);
 const apaP=p=>p<0.001?'<i>p</i> &lt; .001':'<i>p</i> = '+noLead(p.toFixed(3));
 const apaPc=p=>p<0.001?'&lt; .001':noLead(p.toFixed(3));
 const SRC={
- n:{pg:1,t:'樣本數 <i>n</i>：訂單筆數。'},
- b0:{pg:2,t:'截距 <i>B</i>（b₀）：外送時間和運費都是 0 時的預測值，超出資料範圍，通常不解讀。'},
- b1:{pg:3,t:'外送時間的偏迴歸係數 <i>B</i>（b₁）：運費相同時，外送時間多 1 分鐘，滿意度平均改變多少（第 3 頁）。'},
- b2:{pg:3,t:'運費的偏迴歸係數 <i>B</i>（b₂）：外送時間相同時，運費多 1 元，滿意度平均改變多少（第 3 頁）。'},
- se:{pg:5,t:'<i>SE</i>：係數的標準誤，第 5 頁 t 檢定的分母；共線性會讓它變大（第 6 頁）。'},
- beta:{pg:7,t:'標準化係數 β = <i>B</i> × s<sub>x</sub> ÷ s<sub>y</sub>：x 增加 1 個標準差，y 改變幾個標準差。'},
- t:{pg:5,t:'<i>t</i> = <i>B</i> ÷ <i>SE</i>，自由度 n − k − 1（第 5 頁）。'},
- p:{pg:5,t:'個別係數的雙尾 <i>p</i> 值（第 5 頁）。'},
- ci:{pg:5,t:'95% 信賴區間 = <i>B</i> ± t 臨界值 × <i>SE</i>；不含 0 ⇔ 拒絕 H₀（第 5 頁）。'},
- vif:{pg:6,t:'VIF = 1 ÷ (1 − R²ⱼ)；兩個自變數時 R²ⱼ = r²（第 6 頁）。'},
- r2:{pg:4,t:'<i>R</i>² = SSR ÷ SST；調整後 <i>R</i>² 會懲罰多放的變數（第 4 頁）。'},
- F:{pg:5,t:'整體 <i>F</i> = MSR ÷ MSE，自由度 (k, n − k − 1)（第 5 頁）。'},
- asm:{pg:6,t:'殘差的假設要自己看殘差圖判斷，程式無法代你下結論；共線性的判斷也要配合理論（第 6 頁）。'}
+ n:{pg:1,s:1,t:'樣本數 <i>n</i>：訂單筆數。'},
+ b0:{pg:2,s:1,t:'截距 <i>B</i>（b₀）：外送時間和運費都是 0 時的預測值，超出資料範圍，通常不解讀。'},
+ b1:{pg:3,s:2,t:'外送時間的偏迴歸係數 <i>B</i>（b₁）：運費相同時，外送時間多 1 分鐘，滿意度平均改變多少（第 3 章）。'},
+ b2:{pg:3,s:2,t:'運費的偏迴歸係數 <i>B</i>（b₂）：外送時間相同時，運費多 1 元，滿意度平均改變多少（第 3 章）。'},
+ se:{pg:5,s:2,t:'<i>SE</i>：係數的標準誤，第 5 章 t 檢定的分母；共線性會讓它變大（第 6 章）。'},
+ beta:{pg:7,s:2,t:'標準化係數 β = <i>B</i> × s<sub>x</sub> ÷ s<sub>y</sub>：x 增加 1 個標準差，y 改變幾個標準差。'},
+ t:{pg:5,s:2,t:'<i>t</i> = <i>B</i> ÷ <i>SE</i>，自由度 n − k − 1（第 5 章）。'},
+ p:{pg:5,s:2,t:'個別係數的雙尾 <i>p</i> 值（第 5 章）。'},
+ ci:{pg:5,s:2,t:'95% 信賴區間 = <i>B</i> ± t 臨界值 × <i>SE</i>；不含 0 ⇔ 拒絕 H₀（第 5 章）。'},
+ vif:{pg:6,s:4,t:'VIF = 1 ÷ (1 − R²ⱼ)；兩個自變數時 R²ⱼ = r²（第 6 章）。'},
+ r2:{pg:4,s:1,t:'<i>R</i>² = SSR ÷ SST；調整後 <i>R</i>² 會懲罰多放的變數（第 4 章）。'},
+ F:{pg:5,s:1,t:'整體 <i>F</i> = MSR ÷ MSE，自由度 (k, n − k − 1)（第 5 章）。'},
+ asm:{pg:6,s:4,t:'殘差的假設要自己看殘差圖判斷，程式無法代你下結論；共線性的判斷也要配合理論（第 6 章）。'}
 };
 const sp=(k,h)=>`<span data-src="${k}">${h}</span>`;
 let srcOn=null;
@@ -1300,9 +1503,9 @@ function renderApa(S){
 function showSrc(k){
   const d=SRC[k];if(!d)return;srcOn=k;
   document.querySelectorAll('#apaWrap [data-src]').forEach(el=>el.classList.toggle('on',el.dataset.src===k));
-  $('srcBox').innerHTML=`${d.t}${d.pg!==7?`<button class="btn" data-goto="${d.pg}">前往第 ${d.pg} 頁 →</button>`:''}`;
+  $('srcBox').innerHTML=`${d.t}${d.pg!==7?`<button class="btn" data-goto="${d.pg}-${d.s}">前往第 ${d.pg} 章第 ${d.s} 步 →</button>`:`<button class="btn" data-goto="${d.pg}-${d.s}">前往第 ${d.pg} 章第 ${d.s} 步 →</button>`}`;
 }
-$('apaWrap').addEventListener('click',e=>{const g=e.target.closest('[data-goto]');if(g){setTab(+g.dataset.goto);return;}const el=e.target.closest('[data-src]');if(el)showSrc(el.dataset.src);});
+$('apaWrap').addEventListener('click',e=>{const g=e.target.closest('[data-goto]');if(g){const [c,t]=g.dataset.goto.split('-').map(Number);goStep(c,t);return;}const el=e.target.closest('[data-src]');if(el)showSrc(el.dataset.src);});
 
 const BUGS=[
  {t:'本研究以複迴歸分析外送時間與運費對顧客滿意度的關聯（<i>n</i> = 30）。'},
@@ -1326,34 +1529,61 @@ $('bugPara').addEventListener('click',e=>{const el=e.target.closest('[data-bug]'
 $('bugReset').onclick=buildBugs;$('bugShow').onclick=()=>BUGS.forEach((b,i)=>{if(b.e)markBug(i);});
 buildBugs();
 
-/* ================= 分頁 ================= */
-const NT=8,tabs=document.querySelectorAll('nav.tabs button');
-function setTab(n){
-  st.tab=n;tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.tab==n));
-  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.dataset.panel==n));
-  $('main').classList.toggle('full',n===NT);
-  const is3=n===2,is7=n===7;
+/* ================= 章節與步驟 ================= */
+const STEPS={1:3,2:4,3:3,4:2,5:2,6:6,7:4,8:1},CH_MAX=8,tabs=document.querySelectorAll('nav.tabs button');
+const AUTOVIEW={1:'obl',2:'along2',3:'along1',4:'obl'};
+function placeShared(cur){['sh2','sh4','sh6'].forEach(id=>{const el=$(id),slot=cur&&cur.querySelector(`.slot[data-for="${id}"]`);if(slot){slot.appendChild(el);el.hidden=false;}else el.hidden=true;});}
+function goStep(ch,s){
+  const prevCh=st.ch;st.ch=ch;st.s=s;st.tab=ch;
+  if(ch===1&&s===3&&!st.revealed){st.revealed=true;}
+  $('afterReveal').hidden=!st.revealed;
+  if(ch===3){st.p3view=(s===2?'av':'raw');if(s!==2&&st.focus!=='x1'){st.focus='x1';$('focusSeg').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.f==='x1'));}}
+  if(ch===2){$('show3res').checked=(s===4);$('show3plane').checked=true;if(s!==4)st.sel=null;}
+  if(ch===6&&s===5&&st.rS!==.95){loadPreset('collin');st.autoCol=true;}
+  if(prevCh===6&&ch!==6&&(st.preset==='slider'||(st.autoCol&&st.preset==='collin'))){loadPreset('base');}
+  if(ch!==6)st.autoCol=false;
+  tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.ch==ch));
+  let cur=null;document.querySelectorAll('.step').forEach(p=>{const on=p.dataset.ch==ch&&p.dataset.s==s;p.classList.toggle('on',on);if(on)cur=p;});
+  placeShared(cur);
+  $('main').classList.toggle('full',ch===CH_MAX);
+  $('stepbar').hidden=(ch===CH_MAX);
+  const is3=ch===2||(ch===6&&(s===2||s===3)),is7=ch===7;
   svg.toggleAttribute('hidden',is3||is7);svg3.toggleAttribute('hidden',!is3);$('apaWrap').hidden=!is7;
-  $('hint2d').hidden=!canDrag2();$('hint3d').hidden=!is3;$('hintNoise').hidden=n!==4;
+  $('hint2d').hidden=!(ch===1||ch===3);$('hint3d').hidden=!is3;$('hint3d').textContent=ch===6?'拖曳空白處旋轉・→ 下一步':'拖曳空白處旋轉・拖曳資料點上下改滿意度・→ 下一步';$('resetData').parentElement.hidden=(ch===CH_MAX);
   svg.style.cursor=canDrag2()?(st.delMode?'not-allowed':'crosshair'):'default';
   if(!is3)cancelAnimationFrame(V3.anim);
+  const N=STEPS[ch];
+  $('dots').innerHTML=Array.from({length:N},(_,i)=>`<button class="dot${i+1===s?' cur':i+1<s?' done':''}" data-s="${i+1}" aria-label="第 ${i+1} 步"></button>`).join('');
+  $('stepLbl').textContent=`第 ${s} 步／共 ${N} 步`;
+  $('prevStep').disabled=(ch===1&&s===1);
+  $('nextStep').textContent=s<N?'下一步 ▶':(ch<CH_MAX-1?'下一章 ▶':'自我檢測 ▶');
   render();window.scrollTo({top:0});document.querySelector('.side').scrollTop=0;
+  if(is3)goView(ch===6?(s===3?'ridge':'obl'):AUTOVIEW[s]);
 }
-tabs.forEach(b=>b.addEventListener('click',()=>setTab(+b.dataset.tab)));
-document.querySelector('nav.tabs').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;let n=st.tab+(e.key==='ArrowRight'?1:-1);n=(n-1+NT)%NT+1;setTab(n);tabs[n-1].focus();});
+function nextStep(){if(st.s<STEPS[st.ch])goStep(st.ch,st.s+1);else if(st.ch<CH_MAX)goStep(st.ch+1,1);}
+function prevStep(){if(st.s>1)goStep(st.ch,st.s-1);else if(st.ch>1)goStep(st.ch-1,STEPS[st.ch-1]);}
+$('nextStep').onclick=nextStep;$('prevStep').onclick=prevStep;
+$('dots').addEventListener('click',e=>{const b=e.target.closest('.dot');if(b)goStep(st.ch,+b.dataset.s);});
+tabs.forEach(b=>b.addEventListener('click',()=>goStep(+b.dataset.ch,1)));
+document.addEventListener('keydown',e=>{
+  if(/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;
+  const k=e.key;
+  if(k==='ArrowRight'||k==='PageDown'||k===' '){e.preventDefault();nextStep();}
+  else if(k==='ArrowLeft'||k==='PageUp'){e.preventDefault();prevStep();}
+});
 
 /* ================= 自我檢測 ================= */
 const QUIZ=[
  {q:'複迴歸中外送時間的係數 b₁ = −0.60，下列解讀何者正確？',o:['外送時間每多 1 分鐘，每位顧客的滿意度都會降低 0.60 分','在運費相同的情況下，外送時間每多 1 分鐘，滿意度平均降低 0.60 分','不管運費高低，外送時間解釋了滿意度 60% 的變異','外送時間和滿意度的相關係數是 −.60'],a:1,
   e:'偏迴歸係數的關鍵是「其他自變數固定」以及「平均」。它不是每個人都一樣的變化量，也不是 R² 或相關係數。'},
  {q:'在模型中加入「外送員生日月份」這種明顯無關的變數，最可能發生什麼事？',o:['R² 下降，調整後 R² 上升','R² 和調整後 R² 都一定下降','R² 上升（或不變），調整後 R² 可能下降','兩者都不會改變，因為變數無關'],a:2,
-  e:'最小平方法會利用任何巧合的相關，所以 R² 不會下降；調整後 R² 會懲罰多放的變數，新增的解釋力不夠時就下降（第 4 頁）。'},
+  e:'最小平方法會利用任何巧合的相關，所以 R² 不會下降；調整後 R² 會懲罰多放的變數，新增的解釋力不夠時就下降（第 4 章）。'},
  {q:'整體 F 檢定 p < .001，但兩個自變數的 t 檢定都不顯著。最可能的原因是？',o:['兩個自變數高度相關，係數的標準誤被放大','程式算錯了，F 和 t 結論應該一致','樣本太大','依變數不是常態分配'],a:0,
-  e:'兩個變數「合起來」很有解釋力，但彼此太像，資料分不出是誰的功勞，所以個別係數的標準誤膨脹、t 變小。這是共線性的經典現象（第 6 頁）。'},
+  e:'兩個變數「合起來」很有解釋力，但彼此太像，資料分不出是誰的功勞，所以個別係數的標準誤膨脹、t 變小。這是共線性的經典現象（第 6 章）。'},
  {q:'某自變數的 VIF = 4，意思是？',o:['它解釋了 y 變異的 4 倍','它和其他自變數的相關係數是 .4','它的係數變異數是「與其他自變數完全不相關時」的 4 倍，標準誤約 2 倍','模型有 4 個自變數'],a:2,
   e:'VIF = 1 / (1 − R²ⱼ)，衡量係數變異數被放大的倍數；標準誤放大 √VIF 倍。VIF = 4 對應 R²ⱼ = .75。'},
  {q:'外送時間 B = −0.60（分鐘），運費 B = −0.35（元）。哪個說法最恰當？',o:['外送時間的影響一定比較大，因為 |B| 比較大','運費比較重要，因為它的單位比較小','B 相加等於 R²','兩者單位不同，B 不能直接比較；可以看標準化係數 β，但它也只代表本樣本中的相對大小'],a:3,
-  e:'B 帶有單位，換成「元」或「十元」就會改變大小。β 把變數都換成標準分數，比較時較公平，但仍受樣本變異與共線性影響（第 7 頁）。'},
+  e:'B 帶有單位，換成「元」或「十元」就會改變大小。β 把變數都換成標準分數，比較時較公平，但仍受樣本變異與共線性影響（第 7 章）。'},
  {q:'模型的 R² = .67，下列何者正確？',o:['R² 這麼高，代表模型設定正確、可以推論因果','R² 高代表每個係數都顯著','R² 高只表示解釋的變異多，仍要檢查殘差、遺漏變數與共線性，也不代表因果','R² 高代表沒有共線性問題'],a:2,
   e:'R² 只是「解釋了多少變異」。模型可能漏掉重要變數、違反假設，或只是相關而非因果；個別係數也可能因共線性而不顯著。'}
 ];
@@ -1385,8 +1615,8 @@ document.addEventListener('fullscreenchange',()=>{$('fsBtn').textContent=documen
 document.addEventListener('keydown',e=>{if((e.key==='f'||e.key==='F')&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)&&!e.ctrlKey&&!e.metaKey){e.preventDefault();toggleFS();}});
 
 /* ================= 啟動 ================= */
-buildQuiz();refit();
-window.__jodus={st,analyze,ols,genData,r2seq,setTab,V3,render};
+buildQuiz();refit();goStep(1,1);
+window.__jodus={st,analyze,ols,genData,r2seq,goStep,V3,render,resamples};
 window.addEventListener('load',()=>{if(window.renderMathInElement)renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});});
 })();
 </script>
